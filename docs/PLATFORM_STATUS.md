@@ -235,9 +235,9 @@ After an Oct 2026 “low value content” rejection, the platform received a lar
 
 ---
 
-## 6. Editorial queue — publish migration (3 Dec 2026)
+## 6. Editorial queue — CMS one-by-one (3 Dec 2026)
 
-Bodies and cluster links were seeded as **`submitted`**. Migration `2026-12-03-publish-adsense-submitted-queue` publishes this allowlist on backend boot (≈28 slugs: older intent + creatine + whey incl. `is-whey-protein-safe` + cardio). Confirm they show as **published** in CMS after deploy.
+Bodies and cluster links were seeded as **`submitted`**. Migration `2026-12-03-publish-adsense-submitted-queue` briefly auto-published ≈28 slugs; `2026-12-03-unpublish-adsense-submitted-queue` set them back to **`submitted`** so you publish in the CMS one-by-one (hubs hide links until live).
 
 ### Older allowlist (16)
 

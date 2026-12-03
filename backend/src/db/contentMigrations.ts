@@ -900,6 +900,22 @@ async function publishAdsenseSubmittedQueue(): Promise<void> {
   );
 }
 
+/** Revert the 3 Dec auto-publish allowlist so CMS can publish one-by-one. */
+async function unpublishAdsenseSubmittedQueue(): Promise<void> {
+  const res = await pool.query(
+    `UPDATE articles
+     SET status = 'submitted',
+         published_at = NULL,
+         updated_at = NOW()
+     WHERE slug = ANY($1::text[])
+       AND status = 'published'`,
+    [ADSENSE_SUBMITTED_TO_PUBLISH],
+  );
+  console.log(
+    `[db] unpublished ${res.rowCount ?? 0} AdSense auto-publish article(s) (back to submitted)`,
+  );
+}
+
 const AIR_FRYER_INDEX_SLUGS = [
   "paneer-tikka-air-fryer",
   "grilled-chicken-breast-air-fryer",
@@ -959,6 +975,7 @@ const MIGRATIONS: { id: string; run: () => Promise<void> }[] = [
   { id: "2026-11-25-cardio-cluster-links", run: insertCardioClusterLinks },
   { id: "2026-12-03-food-copy-enrichments", run: applyFoodCopyEnrichments },
   { id: "2026-12-03-publish-adsense-submitted-queue", run: publishAdsenseSubmittedQueue },
+  { id: "2026-12-03-unpublish-adsense-submitted-queue", run: unpublishAdsenseSubmittedQueue },
 ];
 
 export async function applyContentMigrations(): Promise<void> {
