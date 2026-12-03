@@ -121,6 +121,10 @@ export default async function BlogArticleByIdPage({ params }: PageProps) {
   }
   const { article, related } = payload;
 
+  if (article.articleNumber == null) {
+    permanentRedirect(`/blog/${categorySlug}/${subcategorySlug}`);
+  }
+
   if (
     String(article.articleNumber) !== articleId ||
     (article.categorySlug &&
