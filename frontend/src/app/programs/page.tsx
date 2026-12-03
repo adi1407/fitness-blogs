@@ -6,6 +6,7 @@ import {
   KnowledgeDisclaimer,
   ProseHtml,
 } from "@/features/knowledge/components/KnowledgeUi";
+import { ProgramsListingGuide } from "@/features/knowledge/content/listingGuides";
 import { fetchKnowledgeSection } from "@/lib/api/knowledge";
 import { ogImageUrl } from "@/lib/og/url";
 
@@ -26,7 +27,8 @@ export async function generateMetadata(): Promise<Metadata> {
     title,
     description,
     alternates: { canonical: "/programs" },
-    robots: pages.length === 0 ? { index: false, follow: true } : undefined,
+    // Temp AdSense mix protection until listing depth clears the quality bar.
+    robots: { index: false, follow: true },
     openGraph: {
       ...OG_DEFAULTS,
       title: `${title} | fitlives`,
@@ -87,6 +89,8 @@ export default async function ProgramsPage() {
           ))}
         </ul>
       ) : null}
+
+      <ProgramsListingGuide />
 
       <KnowledgeDisclaimer />
     </main>

@@ -7,6 +7,7 @@ import { ARTICLE_REWRITES } from "./intentArticles/rewrites";
 import { SEO_META, SEO_META_REWRITES } from "./intentArticles/seoMeta";
 import { INTENT_ARTICLES } from "./seedIntentArticles";
 import { RECIPE_TIMES } from "./knowledge/recipeTimes";
+import { FOOD_COPY_ENRICHMENTS } from "./foods/copyEnrichments";
 
 /**
  * One-off editorial changes to live article bodies. Each migration runs once
@@ -831,6 +832,74 @@ function insertCardioClusterLinks(): Promise<void> {
   );
 }
 
+const WHEY_CLUSTER_TO_PUBLISH = [
+  "is-whey-protein-safe",
+  "how-much-whey-protein-per-day",
+  "whey-protein-concentrate-vs-isolate",
+  "best-time-to-take-whey-protein",
+  "whey-protein-for-vegetarians",
+] as const;
+
+const CARDIO_CLUSTER_TO_PUBLISH = [
+  "how-much-cardio-for-fat-loss",
+  "hiit-vs-steady-state-for-fat-loss",
+  "best-cardio-for-weight-loss",
+] as const;
+
+const ADSENSE_SUBMITTED_TO_PUBLISH = [
+  ...SEEDED_INTENT_TO_PUBLISH,
+  ...CREATINE_CLUSTER_TO_PUBLISH,
+  ...WHEY_CLUSTER_TO_PUBLISH,
+  ...CARDIO_CLUSTER_TO_PUBLISH,
+] as const;
+
+async function applyFoodCopyEnrichments(): Promise<void> {
+  let updated = 0;
+  for (const e of FOOD_COPY_ENRICHMENTS) {
+    const robotsIndex = e.robotsIndex !== false;
+    const tipsJson = JSON.stringify(e.tips);
+    const res = await pool.query(
+      `UPDATE foods
+          SET intro = $2,
+              tips = $3::jsonb,
+              robots_index = $4,
+              updated_at = NOW()
+        WHERE slug = $1
+          AND managed_by = 'seed'
+          AND (intro IS DISTINCT FROM $2
+            OR tips IS DISTINCT FROM $3::jsonb
+            OR robots_index IS DISTINCT FROM $4)`,
+      [e.slug, e.intro, tipsJson, robotsIndex],
+    );
+    updated += res.rowCount ?? 0;
+  }
+  const thin = await pool.query(
+    `UPDATE foods
+        SET robots_index = FALSE,
+            updated_at = NOW()
+      WHERE published = TRUE
+        AND (intro IS NULL OR length(trim(intro)) < 60)`,
+  );
+  console.log(
+    `[db] food copy enrichments on ${updated} seeded food(s); thin intro noindex on ${thin.rowCount ?? 0}`,
+  );
+}
+
+async function publishAdsenseSubmittedQueue(): Promise<void> {
+  const res = await pool.query(
+    `UPDATE articles
+     SET status = 'published',
+         published_at = COALESCE(published_at, NOW()),
+         updated_at = NOW()
+     WHERE slug = ANY($1::text[])
+       AND status <> 'published'`,
+    [ADSENSE_SUBMITTED_TO_PUBLISH],
+  );
+  console.log(
+    `[db] published ${res.rowCount ?? 0} AdSense submitted-queue article(s)`,
+  );
+}
+
 const AIR_FRYER_INDEX_SLUGS = [
   "paneer-tikka-air-fryer",
   "grilled-chicken-breast-air-fryer",
@@ -888,6 +957,8 @@ const MIGRATIONS: { id: string; run: () => Promise<void> }[] = [
   { id: "2026-11-23-whey-cluster-links", run: insertWheyClusterLinks },
   { id: "2026-11-23-index-air-fryer-recipes", run: indexAirFryerRecipes },
   { id: "2026-11-25-cardio-cluster-links", run: insertCardioClusterLinks },
+  { id: "2026-12-03-food-copy-enrichments", run: applyFoodCopyEnrichments },
+  { id: "2026-12-03-publish-adsense-submitted-queue", run: publishAdsenseSubmittedQueue },
 ];
 
 export async function applyContentMigrations(): Promise<void> {

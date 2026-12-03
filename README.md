@@ -19,6 +19,8 @@
 | [docs/CONTENT_MODEL.md](./docs/CONTENT_MODEL.md) | CMS fields & Postgres entities |
 | [docs/SEO_PLAYBOOK.md](./docs/SEO_PLAYBOOK.md) | Intent, schema, quality |
 | [docs/BUILD_ROADMAP.md](./docs/BUILD_ROADMAP.md) | Phased delivery |
+| [docs/PLATFORM_STATUS.md](./docs/PLATFORM_STATUS.md) | Live vs open (incl. AdSense) |
+| [docs/SEO_SCOREBOARD.md](./docs/SEO_SCOREBOARD.md) | SEO / AdSense scoreboard |
 
 Cursor rule: `.cursor/rules/fitness-platform.mdc` (always on).
 

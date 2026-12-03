@@ -32,6 +32,8 @@ export type Food = FoodSummary & {
   compareSlug: string | null;
   imageUrl?: string;
   imageAlt?: string;
+  /** When false, page should emit noindex,follow (thin or scaffold entries). */
+  robotsIndex?: boolean;
 };
 
 export type FoodDetail = { food: Food; compare: Food | null; related: FoodSummary[] };

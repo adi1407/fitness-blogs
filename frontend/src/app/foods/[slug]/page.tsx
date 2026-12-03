@@ -15,10 +15,14 @@ import {
   forGrams,
   formatG,
   goalNotes,
+  indianMealUses,
   isHighProtein,
+  macroSplit,
+  portionGuide,
   proteinPer100Kcal,
   servingNoun,
   shortName,
+  trackingTips,
 } from "@/features/foods/lib/nutrition";
 import { DIET_LABEL, FOOD_CATEGORY_LABEL, type Food, type FoodSummary } from "@/features/foods/types";
 import { ARTICLES, CALCULATORS, type LinkItem } from "@/features/tools/content/links";
@@ -77,6 +81,7 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
   return {
     title,
     description,
+    ...(food.robotsIndex === false ? { robots: { index: false, follow: true } } : {}),
     alternates: { canonical: `/foods/${food.slug}` },
     openGraph: {
       ...OG_DEFAULTS,
@@ -95,6 +100,7 @@ function faqFor(food: Food) {
   const lower = name.toLowerCase();
   const per100 = forGrams(food, 100);
   const notes = goalNotes(food);
+  const density = proteinPer100Kcal(food);
   const items = food.servings
     .filter((s) => !/^100 g/.test(s.label))
     .slice(0, 2)
@@ -111,6 +117,39 @@ function faqFor(food: Food) {
   });
   items.push({ question: `Is ${lower} good for weight loss?`, answer: notes.weightLoss });
   items.push({ question: `Is ${lower} good for muscle building?`, answer: notes.muscle });
+
+  const split = macroSplit(food);
+  items.push({
+    question: `How many carbs are in 100 g of ${lower}?`,
+    answer: `100 g of ${food.basisLabel} has about ${formatG(per100.carbsG)} carbohydrate, ${per100.kcal} kcal and ${formatG(per100.fiberG)} dietary fibre — roughly ${split.carbsPct}% of calories from carbs (Atwater 4/4/9).`,
+  });
+
+  if (food.fiberG >= 3) {
+    items.push({
+      question: `How much fibre is in 100 g of ${lower}?`,
+      answer: `100 g provides about ${formatG(per100.fiberG)} fibre at ${per100.kcal} kcal. ${per100.fiberG >= 8 ? `${name} is relatively high in fibre for a staple food, which can help meals feel more filling.` : `Fibre still counts toward satiety even when calories are moderate — weigh portions rather than assuming "healthy" means unlimited amount.`}`,
+    });
+  }
+
+  const sm = food.defaultServing ?? food.servings[0];
+  const smN = forGrams(food, sm.grams);
+  if (density >= 5 && smN.proteinG >= 5) {
+    const target30 = 30;
+    const gramsFor30 =
+      food.proteinG > 0 ? Math.round(((target30 / food.proteinG) * 100) / 5) * 5 : sm.grams;
+    const n30 = forGrams(food, gramsFor30);
+    items.push({
+      question: `How much ${lower} for about 30 g of protein?`,
+      answer: `About ${formatG(gramsFor30)} of ${food.basisLabel} supplies roughly ${formatG(n30.proteinG)} protein and ${n30.kcal} kcal (straight maths from ${food.source}). For comparison, one ${sm.label.replace(/\s*\(.*\)$/, "").toLowerCase()} has about ${formatG(smN.proteinG)} protein.`,
+    });
+  } else if (food.kcal >= 300) {
+    const k200 = forGrams(food, 200);
+    items.push({
+      question: `How many calories are in 200 g of ${lower}?`,
+      answer: `200 g of ${food.basisLabel} is about ${k200.kcal} kcal (${formatG(k200.proteinG)} protein, ${formatG(k200.fatG)} fat). Because ${name} is energy-dense (${food.kcal} kcal per 100 g), doubling a weighed portion quickly adds calories — log grams, not guesswork.`,
+    });
+  }
+
   return items;
 }
 
@@ -196,6 +235,9 @@ export default async function FoodPage({ params }: { params: Promise<Params> }) 
   const { serving, n } = quickAnswer(food);
   const per100 = forGrams(food, 100);
   const notes = goalNotes(food);
+  const portions = portionGuide(food);
+  const meals = indianMealUses(food);
+  const trackTips = trackingTips(food);
   const faq = faqFor(food);
   const highProtein = isHighProtein(food);
   const isPublished = await publishedFilter([
@@ -352,6 +394,40 @@ export default async function FoodPage({ params }: { params: Promise<Params> }) 
                 ))}
               </ul>
             ) : null}
+          </section>
+
+          <section aria-labelledby="portions">
+            <h2 id="portions" className="text-2xl font-semibold tracking-tight">
+              Portion guide: fat loss vs muscle
+            </h2>
+            <div className="mt-4 space-y-4 text-sm leading-relaxed text-foreground/80">
+              {portions.map((p) => (
+                <p key={p.slice(0, 48)}>{p}</p>
+              ))}
+            </div>
+          </section>
+
+          <section aria-labelledby="indian-meals">
+            <h2 id="indian-meals" className="text-2xl font-semibold tracking-tight">
+              Indian meal ideas with {name.toLowerCase()}
+            </h2>
+            <p className="mt-3 text-sm leading-relaxed text-foreground/80">{meals.lead}</p>
+            <ul className="mt-4 list-disc space-y-2 pl-5 text-sm leading-relaxed text-foreground/80">
+              {meals.ideas.map((idea) => (
+                <li key={idea.slice(0, 56)}>{idea}</li>
+              ))}
+            </ul>
+          </section>
+
+          <section aria-labelledby="tracking">
+            <h2 id="tracking" className="text-2xl font-semibold tracking-tight">
+              Tracking &amp; cooking tips
+            </h2>
+            <ul className="mt-4 list-disc space-y-2 pl-5 text-sm leading-relaxed text-foreground/80">
+              {trackTips.map((t) => (
+                <li key={t.slice(0, 56)}>{t}</li>
+              ))}
+            </ul>
           </section>
 
           {compare ? (

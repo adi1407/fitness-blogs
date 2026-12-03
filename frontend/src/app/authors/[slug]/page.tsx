@@ -38,6 +38,8 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   return {
     title,
     description,
+    // Temp AdSense mix protection until author hubs clear the depth bar.
+    robots: { index: false, follow: true },
     alternates: { canonical: `/authors/${author.slug}` },
     openGraph: {
       ...OG_DEFAULTS,

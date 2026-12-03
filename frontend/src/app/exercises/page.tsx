@@ -3,6 +3,7 @@ import { OG_DEFAULTS } from "@/lib/seo";
 import Link from "next/link";
 import { KnowledgeBreadcrumbs } from "@/features/knowledge/components/KnowledgeUi";
 import { ExercisesHaloSection } from "@/features/exercises/components/ExercisesHaloSection";
+import { ExercisesListingGuide } from "@/features/knowledge/content/listingGuides";
 import { ogImageUrl } from "@/lib/og/url";
 
 const TITLE = "Exercise Library — Chest, Back, Legs, Arms, Core & Cardio";
@@ -204,6 +205,8 @@ export default function ExercisesPage() {
           </li>
         </ul>
       </section>
+
+      <ExercisesListingGuide />
     </main>
   );
 }

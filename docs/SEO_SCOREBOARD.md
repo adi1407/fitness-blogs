@@ -98,6 +98,10 @@ Until that export exists, titles were tuned for the pages with the highest comme
 
 ## AdSense review
 
+**3 Dec 2026 — rejected again: low-value content.** Technical setup still fine. Live sitemap audit (`docs/seo/adsense-audit/2026-12-03/`): **220** URLs → **19 fail** (&lt;400), **131 warn** (400–799), **70 pass** (≥800). Thin indexed surface was listings (`/authors`, `/exercises`, `/reviews`), subcategory hubs (~75–400), and templated foods (~700 × ~50).
+
+**Dec 2026 quality pass (in progress / shipping):** deepen hubs + foods; temp `noindex` on authors/reviews/programs listings; foods `robots_index` + sitemap; publish 28 submitted long-form articles via migration; re-audit gate before next AdSense click — see `docs/seo/adsense-audit/2026-12-03/REAPPLY_CHECKLIST.md`.
+
 **11 Oct 2026 — "Needs attention: Low value content".** Technical setup was fine (`ads.txt` with `pub-1696625365436242`, adsbygoogle script in `<head>`, robots not blocking, trust pages present). The cause was the content mix: most sitemap URLs were 100–200-word database and hub pages.
 
 | Date | Change | PR |
@@ -112,6 +116,17 @@ Until that export exists, titles were tuned for the pages with the highest comme
 | 13 Oct 2026 | 4 programs with workout tables and 12-week progression; 3 criteria-based buying guides (no testing claims); both hubs | [#142](https://github.com/adi1407/fitness-blogs/pull/142) |
 | 13 Oct 2026 | Essentials guide on 17 indexed blog subcategory hubs; `/training` and `/about` expanded | [#144](https://github.com/adi1407/fitness-blogs/pull/144) |
 | 13 Oct 2026 | Editorial policy rewritten; `/exercises`, `/foods`, `/authors` guides; 2 FAQs per subcategory hub; SEO jargon ("thin blog", "doorway pages") removed from visible copy | [#146](https://github.com/adi1407/fitness-blogs/pull/146) |
+| 3 Dec 2026 | Site-wide AdSense pass: wordcount audit script; temp noindex thin nav; foods `robots_index`; listing + subcategory deepen; 50 food enrichments; publish 28 submitted articles | branch `fix/adsense-content-quality` |
+
+**Live audit, 3 Dec 2026** (words in `<main>`, 220 sitemap URLs) — baseline before deploy:
+
+| Status | Count |
+| --- | ---: |
+| fail (&lt;400, indexable) | 19 |
+| warn (400–799) | 131 |
+| pass (≥800) | 70 |
+
+Raw: `docs/seo/adsense-audit/2026-12-03/wordcount.csv`. Post-deploy re-audit required before AdSense re-request.
 
 **Live audit, 13 Oct 2026** (words inside `<main>`, 209 sitemap URLs):
 
@@ -162,16 +177,11 @@ The site has fixed ad slots with reserved height (no layout shift): mid-article 
 
 ## Content status
 
-**20 Nov 2026 — auto-publish reverted.** Migrations briefly published these allowlists, then `2026-11-20-unpublish-auto-published` set them back to `submitted` so they can be published one-by-one in the CMS:
+**3 Dec 2026 — AdSense mix publish.** Migration `2026-12-03-publish-adsense-submitted-queue` publishes the full submitted queue (28 slugs) on next backend boot: 16 older intent + 4 creatine + 5 whey (`is-whey-protein-safe` included) + 3 cardio. Replaces the Nov “CMS one-by-one” hold for AdSense mix.
 
-- **Older (16):** `bmr-vs-tdee`, `1500-calorie-indian-diet-plan`, `vegetarian-protein-sources-india`, `protein-for-weight-loss`, `how-to-gain-weight-for-skinny-guys`, `beginner-3-day-gym-workout-plan`, `how-many-sets-per-muscle-per-week`, `bulking-on-an-indian-diet`, `push-pull-legs-for-beginners`, `how-many-days-a-week-should-i-work-out`, `how-many-calories-should-i-eat-per-day`, `what-is-a-calorie-deficit`, `1200-calorie-indian-diet-plan`, `2000-calorie-indian-diet-plan`, `calories-burned-walking-10000-steps`, `calories-in-indian-thali`
-- **Creatine cluster (4):** `creatine-dosage`, `creatine-loading-phase`, `creatine-for-women`, `creatine-monohydrate-vs-hcl`
+**20 Nov 2026 — auto-publish reverted (historical).** Migrations briefly published allowlists, then `2026-11-20-unpublish-auto-published` set them back to `submitted`.
 
-**23 Nov 2026 — whey cluster in CMS queue (never auto-published):** `how-much-whey-protein-per-day`, `whey-protein-concentrate-vs-isolate`, `best-time-to-take-whey-protein`, `whey-protein-for-vegetarians`.
-
-**25 Nov 2026 — cardio fat-loss cluster in CMS queue (never auto-published):** `how-much-cardio-for-fat-loss`, `hiit-vs-steady-state-for-fat-loss`, `best-cardio-for-weight-loss`. Opens empty `cardio-weight-loss` subcategory once published.
-
-No other published articles were changed. Hub links stay hidden until each slug is published manually.
+**23–25 Nov 2026 — whey + cardio clusters seeded `submitted`** (historical queue; now covered by the 3 Dec publish migration).
 
 The thin early articles (`is-paneer-good-for-weight-loss`, `how-much-water-should-you-drink`, `2-eggs-calories-and-protein`, `best-high-protein-indian-foods`) were rewritten on 13 Oct 2026 — see the AdSense review section.
 
