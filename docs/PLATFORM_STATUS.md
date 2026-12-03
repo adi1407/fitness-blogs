@@ -20,7 +20,7 @@ fitlives is no longer a scaffold. It is a **live fitness knowledge platform** wi
 | Recipes (indexable) | **~8** |
 | Programs / reviews | **4 / 3** |
 | Trust & legal pages | **10** (all HTTP 200) |
-| Articles waiting in CMS (`submitted`) | **~27** (see §6) |
+| Articles waiting in CMS (`submitted`) | **~0 after Dec publish migration** (see §6) |
 
 **North star (unchanged):** Search → complete answer → calculator or database → related cluster → subscribe / account → return.
 
@@ -220,22 +220,24 @@ Roles and draft → review → publish are in place; public hubs **hide links** 
 
 Exact ownership of Google queries lives in `SEO_KEYWORD_MAP.md` (one query → one owner URL).
 
-### 5.2 AdSense & quality pass (already done)
+### 5.2 AdSense & quality pass
 
-After an Oct 2026 “low value content” rejection, the platform received a large depth pass:
+After an Oct 2026 “low value content” rejection, the platform received a large depth pass (exercises, recipes, programs, reviews, hubs, trust pages).
 
-- Thin articles rewritten to ~800–1,000+ words where needed.
-- Exercise guides rebuilt with setup, cues, tables, progression, safety, FAQ.
-- Recipes, programs, reviews, subcategory hubs expanded.
-- Trust / privacy / about pages completed for AdSense review readiness.
+**3 Dec 2026 — rejected again for low-value content** (indexed mix still too thin). Shipping a second pass:
 
-**Status:** technical + content readiness for **AdSense re-request** is documented in `SEO_SCOREBOARD.md`. Manual ad unit IDs still optional until approval.
+- Sitemap wordcount audit (`frontend/scripts/wordcount-audit.mjs`); baseline in `docs/seo/adsense-audit/2026-12-03/`
+- Temp `noindex` on `/authors` (+ profiles), `/reviews`, `/programs`; foods `robots_index` + sitemap honor
+- Deepened listing + subcategory guides; 50 food copy enrichments; food page uniqueness helpers
+- Migration publishes the ~28 submitted long-form articles (intent / creatine / whey / cardio)
+
+**Gate before re-apply:** `docs/seo/adsense-audit/2026-12-03/REAPPLY_CHECKLIST.md` — post-deploy re-audit, then request review **once**. Slot env vars stay optional until approval.
 
 ---
 
-## 6. Editorial queue — built but not live yet
+## 6. Editorial queue — publish migration (3 Dec 2026)
 
-These articles exist in the CMS as **`submitted`**. Bodies and cluster links are seeded; **hubs hide links until you publish** in the CMS (one-by-one).
+Bodies and cluster links were seeded as **`submitted`**. Migration `2026-12-03-publish-adsense-submitted-queue` publishes this allowlist on backend boot (≈28 slugs: older intent + creatine + whey incl. `is-whey-protein-safe` + cardio). Confirm they show as **published** in CMS after deploy.
 
 ### Older allowlist (16)
 
@@ -245,16 +247,13 @@ These articles exist in the CMS as **`submitted`**. Bodies and cluster links are
 
 `creatine-dosage`, `creatine-loading-phase`, `creatine-for-women`, `creatine-monohydrate-vs-hcl`
 
-### Whey cluster (4)
+### Whey cluster (5)
 
-`how-much-whey-protein-per-day`, `whey-protein-concentrate-vs-isolate`, `best-time-to-take-whey-protein`, `whey-protein-for-vegetarians`
+`is-whey-protein-safe`, `how-much-whey-protein-per-day`, `whey-protein-concentrate-vs-isolate`, `best-time-to-take-whey-protein`, `whey-protein-for-vegetarians`
 
-### Cardio fat-loss cluster (3) — shipped 25–26 Nov 2026
+### Cardio fat-loss cluster (3)
 
-`how-much-cardio-for-fat-loss`, `hiit-vs-steady-state-for-fat-loss`, `best-cardio-for-weight-loss`  
-→ fills empty `cardio-weight-loss` subcategory once published.
-
-**Total in queue ≈ 27 articles.** Publishing these is the single largest near-term organic-growth lever that does not require new engineering.
+`how-much-cardio-for-fat-loss`, `hiit-vs-steady-state-for-fat-loss`, `best-cardio-for-weight-loss`
 
 ---
 
@@ -279,8 +278,8 @@ Raw GSC dumps: `docs/seo/gsc-exports/YYYY-MM-DD/`.
 
 ### P0 — Operator actions (no code)
 
-1. **CMS publish** the ~27 submitted articles (creatine → whey → cardio → older calories/muscle/protein seeds), checking links and metas as each goes live.
-2. **AdSense** — request review if not already pending; after approval, set slot env vars and keep Auto ads’ in-page placements off.
+1. **Confirm deploy** — backend migrations for food enrichments + article publish; frontend AdSense mix protection live.
+2. **Post-deploy wordcount audit** — follow `docs/seo/adsense-audit/2026-12-03/REAPPLY_CHECKLIST.md`, then **AdSense request review once**.
 3. **GSC** — keep `sitemap.xml` submitted; validate 404/noindex fixes after crawl; run monthly striking-distance / CTR loop.
 4. **Air-fryer photos** — upload HTTPS images + alt in CMS for Recipe rich results.
 
@@ -315,10 +314,9 @@ Raw GSC dumps: `docs/seo/gsc-exports/YYYY-MM-DD/`.
 ## 9. Suggested next 30 days
 
 ```
-Week 1  Publish 5–8 highest-intent submitted articles (creatine + whey first)
-        Confirm AdSense review state; resubmit sitemap if needed
-Week 2  Publish cardio cluster (opens subcategory) + 4 older calorie/muscle seeds
-        Upload remaining recipe photos
+Week 1  Deploy AdSense quality pass; confirm migrations; post-deploy wordcount audit
+        AdSense request review once (only if gate passes)
+Week 2  Upload remaining recipe photos; spot-check newly published article hubs
 Week 3  GSC monthly loop (striking distance + low CTR titles)
         5–10 outreach emails for protein-ranking / embeds
 Week 4  Brief next cluster from GSC “no owning page” queries
@@ -351,4 +349,4 @@ Week 4  Brief next cluster from GSC “no owning page” queries
 
 ---
 
-*Last updated: 27 Nov 2026 · Live sitemap count and trust-page checks taken the same day.*
+*Last updated: 3 Dec 2026 · AdSense second rejection + quality-pass shipping; prior snapshot 27 Nov 2026.*

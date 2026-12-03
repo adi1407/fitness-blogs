@@ -54,6 +54,7 @@ const foodsBodySchema = z.object({
     .default(""),
   imageAlt: z.string().trim().max(200).optional().default(""),
   published: z.boolean().optional().default(false),
+  robotsIndex: z.boolean().optional().default(true),
   sortOrder: z.number().int().min(0).max(10_000).optional().default(0),
 });
 
@@ -118,11 +119,11 @@ foodsRouter.post("/", async (req, res) => {
         slug, name, hindi_name, category, diet, is_veg, basis_label,
         kcal, protein_g, carbs_g, fat_g, fiber_g, calcium_mg, iron_mg,
         servings, source, source_ref, source_name, source_note,
-        intro, tips, related_slugs, compare_slug, published, sort_order, managed_by,
+        intro, tips, related_slugs, compare_slug, published, robots_index, sort_order, managed_by,
         image_url, image_alt
       ) VALUES (
         $1,$2,$3,$4,$5,$6,$7,$8,$9,$10,$11,$12,$13,$14,
-        $15::jsonb,$16,$17,$18,$19,$20,$21::jsonb,$22,$23,$24,$25,'cms',$26,$27
+        $15::jsonb,$16,$17,$18,$19,$20,$21::jsonb,$22,$23,$24,$25,$26,'cms',$27,$28
       ) RETURNING *`,
       [
         slug,
@@ -149,6 +150,7 @@ foodsRouter.post("/", async (req, res) => {
         data.relatedSlugs,
         data.compareSlug || null,
         data.published,
+        data.robotsIndex,
         data.sortOrder,
         data.imageUrl,
         data.imageAlt,
@@ -223,12 +225,13 @@ foodsRouter.patch("/:id", async (req, res) => {
         related_slugs = COALESCE($22, related_slugs),
         compare_slug = COALESCE($23, compare_slug),
         published = COALESCE($24, published),
-        sort_order = COALESCE($25, sort_order),
-        image_url = COALESCE($27, image_url),
-        image_alt = COALESCE($28, image_alt),
+        robots_index = COALESCE($25, robots_index),
+        sort_order = COALESCE($26, sort_order),
+        image_url = COALESCE($28, image_url),
+        image_alt = COALESCE($29, image_alt),
         managed_by = 'cms',
         updated_at = NOW()
-      WHERE id = $26
+      WHERE id = $27
       RETURNING *`,
       [
         slug,
@@ -255,6 +258,7 @@ foodsRouter.patch("/:id", async (req, res) => {
         data.relatedSlugs !== undefined ? data.relatedSlugs : null,
         data.compareSlug !== undefined ? data.compareSlug || null : null,
         data.published,
+        data.robotsIndex,
         data.sortOrder,
         req.params.id,
         data.imageUrl !== undefined ? data.imageUrl : null,

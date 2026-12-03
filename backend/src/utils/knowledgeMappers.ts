@@ -85,6 +85,7 @@ export function mapCmsFood(row: Record<string, unknown>) {
     relatedSlugs: asStringArray(row.related_slugs),
     compareSlug: row.compare_slug ? String(row.compare_slug) : null,
     published: row.published === true,
+    robotsIndex: row.robots_index !== false,
     sortOrder: Number(row.sort_order ?? 0),
     managedBy: row.managed_by === "cms" ? "cms" : "seed",
     imageUrl: String(row.image_url ?? ""),

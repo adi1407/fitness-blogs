@@ -3,6 +3,7 @@ import Link from "next/link";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { Breadcrumbs } from "@/components/shared/Breadcrumbs";
 import { fetchAuthors } from "@/features/authors/api/authors";
+import { AuthorsListingGuide } from "@/features/knowledge/content/listingGuides";
 import { ogImageUrl } from "@/lib/og/url";
 import { OG_DEFAULTS, breadcrumbLd } from "@/lib/seo";
 
@@ -22,7 +23,8 @@ export async function generateMetadata(): Promise<Metadata> {
     title: TITLE,
     description: DESCRIPTION,
     alternates: { canonical: "/authors" },
-    robots: authors.length === 0 ? { index: false, follow: true } : undefined,
+    // Authors index stays thin vs article/calculator pages — keep out of AdSense mix until bios deepen further.
+    robots: { index: false, follow: true },
     openGraph: {
       ...OG_DEFAULTS,
       title: `${TITLE} | fitlives`,
@@ -142,6 +144,8 @@ export default async function AuthorsPage() {
           report it.
         </p>
       </section>
+
+      <AuthorsListingGuide />
 
       <ul className="mt-12 space-y-3 text-sm text-muted-foreground">
         <li>

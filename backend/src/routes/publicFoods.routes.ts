@@ -29,6 +29,7 @@ function mapFoodSummary(row: Record<string, unknown>) {
     fatG: n(row.fat_g),
     fiberG: n(row.fiber_g),
     defaultServing: servings[0] ?? null,
+    robotsIndex: row.robots_index !== false,
     updatedAt: row.updated_at,
   };
 }

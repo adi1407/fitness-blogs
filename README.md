@@ -19,6 +19,7 @@
 | [docs/INFORMATION_ARCHITECTURE.md](./docs/INFORMATION_ARCHITECTURE.md) | URLs, nav, clusters |
 | [docs/CONTENT_MODEL.md](./docs/CONTENT_MODEL.md) | CMS fields & Postgres entities |
 | [docs/SEO_PLAYBOOK.md](./docs/SEO_PLAYBOOK.md) | Intent, schema, quality |
+| [docs/SEO_SCOREBOARD.md](./docs/SEO_SCOREBOARD.md) | SEO / AdSense scoreboard |
 | [docs/BUILD_ROADMAP.md](./docs/BUILD_ROADMAP.md) | Original phased plan (see status doc for “done”) |
 
 Cursor rule: `.cursor/rules/fitness-platform.mdc` (always on).

@@ -19,6 +19,10 @@ export const SUBCATEGORY_GUIDES: Record<string, SubcategoryGuide> = {
     paragraphs: [
       "Muscle grows when training challenges it with enough tension and your body has the protein, calories and sleep to repair and build. Each hard set sends a signal; the actual growth happens over the following days. Repeat that cycle for months, gradually making sets harder, and muscle size increases.",
       "Progress is fastest in the first year and slows after that. Beginners can often gain noticeable muscle in the first 3–6 months, while experienced lifters may need a year to add what they once gained in a few months. Genetics, age, sleep and diet all change the rate, which is why comparing yourself with others is rarely useful.",
+      "Hypertrophy is not the same as strength, though they overlap. You can get stronger from neurological improvements before muscles visibly grow. Training in a moderate rep range — often 6–15 reps per set — with controlled tempo and full range of motion tends to send a strong size signal for most people.",
+      "In Indian gyms, crowded peak hours and limited equipment can make progress harder. Prioritise movements you can load consistently: leg press or goblet squats if squat racks are busy, dumbbell presses if benches are taken, and cable or machine rows when bars are occupied. The stimulus matters more than the exact machine.",
+      "Recovery between sessions for the same muscle group usually needs 48–72 hours. Training chest on Monday and again on Wednesday is fine for most intermediates; daily chest work without progression often leads to soreness without growth. If joints ache rather than muscles feel worked, reduce volume or swap to a similar exercise with less stress.",
+      "Tracking helps you see whether growth is happening. Photos in similar lighting every 4–6 weeks, body-weight trends, and measurements such as upper arm and thigh circumference tell a clearer story than daily mirror checks. Pair that with a simple log of top sets so you know you are gradually doing more work over time.",
     ],
     keyPoints: [
       "Train each muscle about twice a week with roughly 10–20 hard sets per week.",
@@ -26,6 +30,9 @@ export const SUBCATEGORY_GUIDES: Record<string, SubcategoryGuide> = {
       "Eat around 1.6 g of protein per kg of body weight per day.",
       "A small calorie surplus speeds growth; a large one mostly adds fat.",
       "Sleep 7–9 hours — recovery is when the growth happens.",
+      "Use full range of motion and controlled reps unless a coach advises otherwise.",
+      "Swap exercises when equipment is limited; keep the same movement pattern.",
+      "Review progress monthly with photos, measures and your training log.",
     ],
     links: [
       { href: "/programs", label: "Training programs" },
@@ -39,6 +46,10 @@ export const SUBCATEGORY_GUIDES: Record<string, SubcategoryGuide> = {
     paragraphs: [
       "Training creates the stimulus for muscle growth, but food supplies the raw materials. The two things that matter most are total daily protein and total daily calories. Meal timing, supplements and specific foods come a distant third.",
       "Indian diets can easily support muscle building. Paneer, curd, dal, soya, eggs, chicken and fish all supply quality protein, and most people simply need to include a protein source at every meal. Spreading protein over 3–4 meals of 25–40 g each is a practical way to reach your total.",
+      "Vegetarian lifters often rely on dal, rajma, chana, soya chunks and paneer. Combining cereals with legumes — dal with rice or roti, chole with rice — improves amino acid balance compared with eating either alone. If appetite is low, whey or plant protein powder after training can help you hit targets without huge meals.",
+      "A lean bulk in India still means navigating weddings, office lunches and festival sweets. You do not need to skip social meals entirely. Eat protein and vegetables first, keep fried items and mithai as occasional treats, and use your weekly scale trend to decide whether your surplus is appropriate.",
+      "Carbohydrates from rice, roti, idli, dosa batter and oats fuel hard training. Very low-carb phases can make leg days miserable and reduce performance. Match carb intake to training days: slightly more on heavy lower-body sessions, steady amounts on rest or light days if that helps digestion.",
+      "Hydration and micronutrients support recovery. Curd and buttermilk add protein and fluid; seasonal fruit covers potassium and fibre. A basic multivitamin is optional if your diet is varied; it does not replace real food or fix a protein shortfall.",
     ],
     keyPoints: [
       "Protein: about 1.6 g per kg of body weight per day suits most lifters.",
@@ -46,6 +57,9 @@ export const SUBCATEGORY_GUIDES: Record<string, SubcategoryGuide> = {
       "Carbohydrates fuel hard training — rice, roti, oats and fruit all work.",
       "Creatine monohydrate is the best-researched supplement for strength and muscle.",
       "Weigh yourself weekly and aim to gain roughly 0.25–0.5% of body weight per week.",
+      "Include protein at breakfast — eggs, curd, paneer bhurji or a shake.",
+      "Combine legumes with grains for better plant protein quality.",
+      "Track oil and ghee in cooking; surplus calories hide quickly in tadkas.",
     ],
     links: [
       { href: "/protein-calculator", label: "Protein calculator" },
@@ -59,6 +73,10 @@ export const SUBCATEGORY_GUIDES: Record<string, SubcategoryGuide> = {
     paragraphs: [
       "Every effective program has the same core: it trains each muscle often enough, uses enough hard sets, and gets harder over time. That last part — progressive overload — is what separates a program from a random workout. You add reps, then weight, and you track it so you know what to beat next time.",
       "The best program is the one you can follow for months. Choose based on how many days you can train consistently, your experience level and the equipment you have. Beginners usually do best with three full-body sessions a week; intermediate lifters often move to an upper / lower split.",
+      "Four-day upper–lower splits let you train each lift twice per week with enough volume without marathon sessions. Home lifters with dumbbells and bands can follow the same principles: push, pull, squat and hinge patterns on fixed days, with rep ranges matched to available load.",
+      "Deload weeks — reducing sets or weight by roughly 40–50% for a week — help when sleep is poor, travel disrupts diet, or joints feel beat up. Skipping them often leads to forced breaks from injury or burnout. Mark an easier week on the calendar every month or two during hard training blocks.",
+      "Exercise selection should balance compounds and isolations. Compounds build overall strength and muscle; curls, lateral raises and calf work tidy weak points. If a barbell movement hurts your shoulders or lower back, regress to machines or dumbbells while you build tolerance — do not grind through sharp pain.",
+      "Programs from generic PDFs rarely match your schedule or gym layout. Use a template from our program library, then substitute exercises you can actually perform each week. Consistency on a good-enough plan beats perfect adherence to an impossible one.",
     ],
     keyPoints: [
       "Start with compound lifts: squat, hinge, push and pull.",
@@ -66,6 +84,9 @@ export const SUBCATEGORY_GUIDES: Record<string, SubcategoryGuide> = {
       "Add reps first, then weight, in small steps.",
       "Run a program for at least 8–12 weeks before changing it.",
       "Take an easier week every 4–8 weeks, or whenever fatigue builds up.",
+      "Match weekly volume to recovery — more is not always better.",
+      "Substitute exercises when equipment or pain limits your options.",
+      "Anchor training to fixed days, like Mon–Wed–Fri or upper–lower repeats.",
     ],
     links: [
       { href: "/programs/beginner-3-day-full-body", label: "Beginner 3-day full body" },
@@ -79,6 +100,10 @@ export const SUBCATEGORY_GUIDES: Record<string, SubcategoryGuide> = {
     paragraphs: [
       "As a beginner, almost any sensible plan works — as long as you show up consistently. Your first job is learning technique on a handful of basic exercises and building the habit of training three times a week. Strength often rises quickly in the first months, partly because your nervous system is learning the movements.",
       "Keep things simple: a full-body plan, enough protein, enough sleep, and steady progress in the weights you lift. Most early mistakes come from doing too much too soon, changing programs constantly, or ignoring food.",
+      "Indian gym culture sometimes pushes ego lifting on day one. Start with empty bars or light dumbbells until form is solid. Trainers who rush heavy squats or bench presses before you can brace and move safely are a red flag — ask for technique coaching, not max tests.",
+      "If you train at home, resistance bands, adjustable dumbbells and a sturdy chair or bench cover most beginner needs. Body-weight squats, push-ups on an incline, rows with bands and hip hinges with a backpack build a base until you join a full gym.",
+      "Nutrition does not need to be fancy. Add eggs or curd at breakfast, dal or chicken at lunch, and paneer or fish at dinner. Use the calorie calculator once to see whether you are eating enough to support new training; under-eating is a common reason beginners feel drained.",
+      "Soreness in the first two weeks is common and usually fades as you adapt. Extreme pain, swelling or sharp joint pain is not normal — reduce load and seek guidance if it persists. Progress photos every month often show changes before you feel them in the mirror.",
     ],
     keyPoints: [
       "Train 3 days a week with full-body sessions.",
@@ -86,6 +111,9 @@ export const SUBCATEGORY_GUIDES: Record<string, SubcategoryGuide> = {
       "Eat protein at every meal and aim for your daily target.",
       "Expect some soreness in the first two weeks — it settles quickly.",
       "Judge progress by your training log and photos, not by the mirror each day.",
+      "Avoid copying advanced lifters' volume or supplements early on.",
+      "Book sessions like appointments — same time slots each week.",
+      "Ask for form checks; film yourself from the side when unsure.",
     ],
     links: [
       { href: "/programs/beginner-3-day-full-body", label: "Beginner 3-day full body" },
@@ -100,6 +128,10 @@ export const SUBCATEGORY_GUIDES: Record<string, SubcategoryGuide> = {
     paragraphs: [
       "You lose fat when your body uses more energy than you eat over weeks and months — a calorie deficit. Specific foods, meal timing and exercises can make a deficit easier or harder to keep, but they can't replace it. Your body also decides where it loses fat from; you can't target belly fat with crunches.",
       "A sustainable approach combines a moderate deficit, high protein, strength training to keep muscle, and daily walking. Expect the scale to move up and down day to day because of water; the weekly average is what tells you whether fat loss is happening.",
+      "Indian households often centre meals on rice, roti and sabzi. Fat loss still works with these staples when portions are measured and protein is added. Skipping entire food groups usually backfires at weddings, festivals or travel when those rules break down.",
+      "Strength training two to four times per week tells your body to keep muscle while fat drops. Light dumbbells at home or gym machines both count. Cardio helps heart health and burns calories, but resistance work protects the shape and strength you want after weight loss.",
+      "Sleep and stress influence hunger hormones and water retention. Short sleep makes cravings for fried snacks and sweets harder to resist. A regular bedtime, less late-night scrolling and a short walk after dinner support both mood and the scale trend.",
+      "Medical conditions, thyroid issues and some medicines affect weight. If you are eating carefully, moving regularly and the scale has not moved for months, a doctor can check basics. This guide is educational — it does not replace professional assessment.",
     ],
     keyPoints: [
       "Aim to lose about 0.5–1% of body weight per week.",
@@ -107,6 +139,9 @@ export const SUBCATEGORY_GUIDES: Record<string, SubcategoryGuide> = {
       "Strength train 2–4 times a week.",
       "Walk daily — steps add up to a meaningful calorie burn.",
       "Track your weekly average weight and waist measurement.",
+      "Measure rice, roti and oil — hidden calories stall progress.",
+      "Plan for festivals with smaller portions, not all-or-nothing dieting.",
+      "Prioritise sleep; fatigue drives snack choices.",
     ],
     links: [
       { href: "/calorie-deficit-calculator", label: "Calorie deficit calculator" },
@@ -120,6 +155,10 @@ export const SUBCATEGORY_GUIDES: Record<string, SubcategoryGuide> = {
     paragraphs: [
       "Start by estimating your maintenance calories — the amount that keeps your weight stable. A calculator gives a starting point; your real weight trend over 2–3 weeks tells you whether it's accurate. Then eat roughly 300–500 kcal a day below maintenance for steady fat loss.",
       "Bigger deficits feel attractive but usually backfire: hunger rises, training suffers, and more of the weight lost can come from muscle. A moderate deficit you can keep for 12 weeks beats an aggressive one you abandon after two.",
+      "Office workers in Indian cities often underestimate chai-with-milk, biscuits at meetings and weekend brunches. Log everything honestly for two weeks, including cooking oil in tadka. The deficit calculator is only as good as the habits you build around real meals.",
+      "As you lose weight, maintenance drops because a smaller body burns less energy. Re-run the TDEE calculator every 4–5 kg lost, or when your weekly average stalls for a month despite accurate tracking. Small downward adjustments beat dramatic cuts.",
+      "Reverse dieting — slowly adding calories after a long diet — helps some people maintain results, but the first step is stabilising at a new weight with measured portions. Jumping straight to old eating habits usually restores weight quickly.",
+      "Women may see larger scale swings near menstruation from water retention. Compare averages across full cycles, not single days. Men often see spikes after salty restaurant meals or alcohol; that is water, not fat regain.",
     ],
     keyPoints: [
       "Find maintenance first, then subtract 300–500 kcal per day.",
@@ -127,6 +166,9 @@ export const SUBCATEGORY_GUIDES: Record<string, SubcategoryGuide> = {
       "Count cooking oil — 1 tablespoon is about 120 kcal.",
       "Re-check your target after every 4–5 kg lost.",
       "If weight hasn't moved in 3–4 weeks, review your tracking before cutting more.",
+      "Include snacks, chai and weekend meals in your log.",
+      "Avoid eating under 1,400 kcal without medical supervision.",
+      "Use weekly averages, not daily panic weigh-ins.",
     ],
     links: [
       { href: "/tdee-calculator", label: "TDEE calculator" },
@@ -140,6 +182,10 @@ export const SUBCATEGORY_GUIDES: Record<string, SubcategoryGuide> = {
     paragraphs: [
       "No single food causes or prevents weight loss — total calories decide that. But some foods make a deficit much easier because they're filling for their calories. Protein-rich foods, vegetables, dals, fruit and whole grains keep you full; fried snacks, sweets and sugary drinks pack a lot of calories into a small amount.",
       "Indian staples work well in a deficit when portions are measured. Rice and roti are both fine; the amount matters more than the choice. Paneer is filling but calorie-dense, while curd, dal and egg whites give protein for fewer calories.",
+      "Tiffin boxes are an advantage: home-cooked dal, vegetable sabzi and controlled rice portions beat canteen fried rice most days. Keep roasted chana, fruit or curd handy when evening hunger hits before dinner.",
+      "Restaurant thalis and buffet spreads make portion control hard. Start with salad or raita, choose grilled or tandoori proteins when possible, and share sweets rather than finishing a full portion. One heavy meal does not ruin a week; string of unlogged weekends does.",
+      "Protein at breakfast reduces grazing before lunch. Options include besan chilla, eggs, Greek-style hung curd with fruit or leftover dal with a small roti. Check the protein ranking list for Indian foods when you need high-protein vegetarian ideas.",
+      "Alcohol adds calories without fullness and can weaken food choices the next day. If you drink socially, count those calories in your daily target and pair with water. Sugary mocktails and packaged juices count the same way soda does.",
     ],
     keyPoints: [
       "Build each meal around a protein source.",
@@ -147,6 +193,9 @@ export const SUBCATEGORY_GUIDES: Record<string, SubcategoryGuide> = {
       "Measure rice, roti and oil rather than eyeballing them.",
       "Swap fried snacks for roasted chana, sprouts or fruit.",
       "Drink water or unsweetened tea instead of sugary drinks.",
+      "Use the Indian food database to estimate home and street foods.",
+      "Batch low-oil sabzi and dal for the work week.",
+      "Plan protein-rich snacks before long commutes.",
     ],
     links: [
       { href: "/foods/indian", label: "Indian food database" },
@@ -160,6 +209,10 @@ export const SUBCATEGORY_GUIDES: Record<string, SubcategoryGuide> = {
     paragraphs: [
       "A good meal plan is built from foods you already eat, portioned to fit your calorie target. Start by splitting your daily calories across 3–4 meals, put a protein source in each, and fill the rest with vegetables and a measured portion of grains. Repeat the meals you like — variety matters less than consistency.",
       "Planning ahead removes most daily decisions. Cooking dal, sprouts or a masala base in batches means a balanced meal takes minutes on busy days.",
+      "Sample structure for a 1,800 kcal day: curd and fruit breakfast, dal-rice-sabzi lunch with measured oil, nuts or chana as a snack, and grilled fish or paneer tikka with salad at dinner. Adjust grams using the calorie calculator rather than copying someone else's portions.",
+      "Families eating together can share the same dishes with different portions. Cook one dal and sabzi; adults measure rice and protein while kids eat freely. This avoids cooking separate diet food that feels isolating at the table.",
+      "Grocery lists aligned to your plan reduce impulse buys of namkeen and mithai. Shop after a meal, buy fruit and protein first, and keep treat foods out of sight if they trigger overeating.",
+      "Meal prep does not mean eating identical boxes all week. Prep components — boiled eggs, soaked sprouts, chopped salad, cooked dal — and mix them into different plates so boredom does not break the plan.",
     ],
     keyPoints: [
       "Pick your daily calorie target first, then plan meals to fit it.",
@@ -167,6 +220,9 @@ export const SUBCATEGORY_GUIDES: Record<string, SubcategoryGuide> = {
       "Keep two or three go-to breakfasts and dinners on rotation.",
       "Batch-cook dal, sabzi bases and chilla batter.",
       "Plan one flexible meal a week so the plan doesn't feel rigid.",
+      "Write a short grocery list tied to your week's menu.",
+      "Use containers to pre-portion rice and snacks.",
+      "Log plans in the same app or notebook you use for tracking.",
     ],
     links: [
       { href: "/calorie-calculator", label: "Calorie calculator" },
@@ -180,6 +236,10 @@ export const SUBCATEGORY_GUIDES: Record<string, SubcategoryGuide> = {
     paragraphs: [
       "Walking is the easiest way to raise the calories you burn without adding much hunger or fatigue. A brisk 30–45 minute walk can burn roughly 120–250 kcal depending on your body weight and pace, and those calories add up across a week. Everyday movement — standing, climbing stairs, doing chores — often varies by hundreds of calories between people.",
       "Walking also supports heart health, mood and recovery from training. Pair it with a moderate calorie deficit and strength training for the best results.",
+      "In hot Indian summers, walk early morning or after sunset when possible. Indoor malls, office corridors during breaks and treadmill incline walks keep habit alive when outdoor heat is extreme.",
+      "Desk jobs in IT and BPO roles crush daily steps unless you build rituals: walking calls, staircase breaks every hour and parking farther from the entrance. Even 2,000 extra steps a day over a month nudges the deficit without feeling like a second workout.",
+      "Post-meal walks of 10–15 minutes help blood sugar settle and reduce the urge to nap instead of move. They are not a magic fix for weight, but they stack with your step goal and digestion comfort.",
+      "Wearable step counts are estimates. Focus on beating your own weekly average rather than chasing a perfect 10,000 every day. Use the steps-to-calories tool to see how added walking supports your deficit target.",
     ],
     keyPoints: [
       "Find your current daily average, then add 1,000–2,000 steps.",
@@ -187,6 +247,9 @@ export const SUBCATEGORY_GUIDES: Record<string, SubcategoryGuide> = {
       "Use stairs, phone-call walks and short errands on foot.",
       "Incline walking raises the burn without running.",
       "Consistency beats occasional very long walks.",
+      "Schedule walks when heat is lower if you live in a hot climate.",
+      "Pair walking with a deficit — steps alone rarely fix overeating.",
+      "Track weekly averages, not guilt over single low days.",
     ],
     links: [
       { href: "/steps-to-calories-calculator", label: "Steps to calories calculator" },
@@ -200,6 +263,10 @@ export const SUBCATEGORY_GUIDES: Record<string, SubcategoryGuide> = {
     paragraphs: [
       "Intermittent fasting limits when you eat — for example, a 16:8 schedule with an 8-hour eating window. It can help with weight loss mainly because a shorter window makes it easier to eat less overall. In studies that match calories, fasting generally produces similar fat loss to a regular calorie deficit.",
       "It suits some people and not others. If skipping breakfast feels natural, fasting can be a simple structure. If it leads to overeating later, low energy for training or an unhealthy focus on food, a regular meal pattern works just as well.",
+      "Many Indian professionals skip breakfast already because of commute timing. Formal 16:8 can align with an early lunch and dinner before 8 pm, but evening social meals and late work calls often break the window. Flexibility beats rigid rules that clash with family meals.",
+      "During Ramadan or other religious fasts, training and protein needs still matter. Speak with a qualified professional if you manage diabetes or take medication — fasting affects blood sugar and dosing.",
+      "Black coffee, plain tea and water do not break most fasting protocols aimed at weight loss. Chai with milk and sugar does count as food. Be honest about what enters the window so your deficit math stays real.",
+      "Women who feel dizzy, miss periods or binge after fasting should reconsider the approach. Regular meals with measured portions achieve the same fat loss without those risks for many people.",
     ],
     keyPoints: [
       "Total calories still decide fat loss.",
@@ -207,6 +274,9 @@ export const SUBCATEGORY_GUIDES: Record<string, SubcategoryGuide> = {
       "Drink water, black coffee or plain tea while fasting.",
       "Not suitable during pregnancy or for people with a history of eating disorders.",
       "People with diabetes or on medication should speak to a doctor first.",
+      "Align your window with work and family meals when possible.",
+      "Avoid overeating sweets in the window just because you fasted.",
+      "Break fasts gently with protein and fibre, not deep-fried snacks.",
     ],
     links: [
       { href: "/calorie-calculator", label: "Calorie calculator" },
@@ -220,6 +290,10 @@ export const SUBCATEGORY_GUIDES: Record<string, SubcategoryGuide> = {
     paragraphs: [
       "Weight loss is rarely a straight line. Water retention from salty meals, hard workouts, stress or the menstrual cycle can hide fat loss for one to two weeks. A real plateau is when your weekly average weight and waist measurement haven't changed for three to four weeks.",
       "When that happens, check the basics before cutting calories further. Portions tend to creep up, weekend eating adds up, and daily steps often fall as you diet. As you lose weight, your maintenance calories also drop, so your old deficit gets smaller.",
+      "Revisit the Indian food database if you have been eyeballing portions. A slightly larger roti, extra spoon of ghee or second helping of rice at lunch can erase a 300 kcal deficit across the week.",
+      "Training harder is not always the answer. Chronic fatigue raises cortisol and appetite. Sometimes a diet break at maintenance for one to two weeks improves adherence before you resume a modest deficit.",
+      "Non-scale wins — looser clothes, better sleep, stronger lifts — may show progress while the scale stalls. Waist tape at the navel often moves when weight is flat because you are recompositioning slightly.",
+      "If everything is accurate and you are already lean, further loss may need smaller deficits and more patience. Very low body fat is harder to maintain; consider whether your goal still fits your health and lifestyle.",
     ],
     keyPoints: [
       "Compare weekly averages, not single weigh-ins.",
@@ -227,6 +301,9 @@ export const SUBCATEGORY_GUIDES: Record<string, SubcategoryGuide> = {
       "Count oils, drinks, snacks and weekends.",
       "Check that your daily steps haven't fallen.",
       "Only then reduce calories by about 100–200 kcal a day.",
+      "Update TDEE after significant weight loss.",
+      "Measure waist and hips alongside the scale.",
+      "Consider a short maintenance phase if diet fatigue is high.",
     ],
     links: [
       { href: "/tdee-calculator", label: "TDEE calculator" },
@@ -240,6 +317,10 @@ export const SUBCATEGORY_GUIDES: Record<string, SubcategoryGuide> = {
     paragraphs: [
       "Weight-loss advice is full of rules that sound convincing but don't hold up: no rice after dark, no fruit because of sugar, fat-burning drinks, or spot-reducing belly fat with crunches. Most of these persist because they sometimes lead people to eat less overall — not because the specific rule matters.",
       "The evidence points to a few consistent principles: a sustained calorie deficit, enough protein, regular activity and habits you can keep. When you hear a new rule, ask whether it changes total calories, protein or activity. If it doesn't, it probably won't change your results.",
+      "Ayurvedic or herbal teas marketed for belly fat usually work only if they replace higher-calorie habits or act as a placebo for mindful eating. They are not medicines that melt fat. Warm water after meals is fine for digestion comfort; it does not burn calories by itself.",
+      "Carbohydrate fear often comes from short-term water loss on very low-carb plans, not superior fat loss when calories match. Indian athletes and lifters routinely eat rice and roti while staying lean because totals and activity align with their goals.",
+      "Detox cleanses and juice fasts drop weight quickly from water and muscle glycogen, then rebound when normal eating returns. Sustainable fat loss looks boring: measured home food, protein, walking and patience.",
+      "Social media before-and-after photos rarely show maintenance, health markers or the full year of effort. Compare your process to evidence-based basics, not influencer shortcuts.",
     ],
     keyPoints: [
       "No single food makes you gain or lose fat on its own.",
@@ -247,6 +328,9 @@ export const SUBCATEGORY_GUIDES: Record<string, SubcategoryGuide> = {
       "Detox teas and fat-burner pills are not a substitute for a deficit.",
       "You can't choose where you lose fat from.",
       "Slow, steady loss is more likely to last.",
+      "Fruit, rice and roti fit fat loss when portions are controlled.",
+      "Sweating more does not equal more fat burned — it is water loss.",
+      "Spot training does not remove fat from one body part.",
     ],
     links: [
       { href: "/weight-loss", label: "Weight loss guide" },
@@ -261,6 +345,10 @@ export const SUBCATEGORY_GUIDES: Record<string, SubcategoryGuide> = {
     paragraphs: [
       "Your body burns energy in three main ways: keeping you alive at rest (BMR), digesting food, and movement — both exercise and everyday activity. Together these make up your total daily energy expenditure (TDEE). Eat about the same as your TDEE and your weight stays stable; eat less and you lose weight; eat more and you gain.",
       "Calculators estimate these numbers from your age, sex, height, weight and activity level, but they can be off by a few hundred calories. Use the estimate as a starting point, then adjust based on what your weight actually does over two to three weeks.",
+      "Sedentary office work with long commutes lowers TDEE more than a single gym session raises it. Activity multipliers in calculators are averages; if you sit 10 hours a day, choose conservative settings and add walking separately.",
+      "Thermic effect of food — energy used to digest meals — is real but smaller than social media claims. Protein has a slightly higher thermic cost than fat or carbs, another reason higher-protein diets help some people maintain a deficit.",
+      "Packaged Indian snacks often list calories per serve smaller than what people actually eat. Weigh the full packet portion once. Restaurant and street food entries in databases are estimates; use them consistently rather than expecting lab precision.",
+      "Children, teens, pregnant women and older adults have different needs. This hub focuses on general adult education; personalised targets belong with a dietitian or doctor when health conditions apply.",
     ],
     keyPoints: [
       "BMR is usually the largest part of daily calorie burn.",
@@ -268,6 +356,9 @@ export const SUBCATEGORY_GUIDES: Record<string, SubcategoryGuide> = {
       "Track your weight trend to check any calculator estimate.",
       "Protein, carbohydrates and fat give 4, 4 and 9 kcal per gram.",
       "Food labels and databases are estimates — consistency matters more than precision.",
+      "Revisit TDEE when weight, job activity or training volume changes.",
+      "Use BMR for curiosity; use TDEE for daily eating targets.",
+      "Alcohol provides 7 kcal per gram — count it in totals.",
     ],
     links: [
       { href: "/bmr-calculator", label: "BMR calculator" },
@@ -281,6 +372,10 @@ export const SUBCATEGORY_GUIDES: Record<string, SubcategoryGuide> = {
     paragraphs: [
       "Protein helps you build and keep muscle, keeps you full, and supports recovery. The minimum recommended intake for adults is about 0.8 g per kg of body weight, but people who strength train or are losing weight usually benefit from more — around 1.2–2.0 g per kg.",
       "Many Indian diets fall short of this, especially vegetarian ones built around cereals. The fix is simple: add a protein source to every meal. Dal, curd, paneer, soya, eggs, chicken and fish all count, and protein powder can fill gaps when needed.",
+      "Distribute protein rather than loading it all at dinner. Breakfast skippers can add curd, sattu, or eggs; lunch might be rajma or chicken curry with measured rice; snacks can be roasted chana or a small paneer portion.",
+      "Whey and plant blends are convenient after training when a full meal is hours away. They supplement food, not replace dal and vegetables. Lactose-intolerant people can use whey isolate, soya or pea protein.",
+      "Older adults need adequate protein too — it supports muscle maintenance with age. Gentle resistance training plus protein at each meal helps preserve strength for daily activities.",
+      "Kidney disease and some metabolic conditions require medical protein limits. Healthy people lifting weights are not harmed by intakes up to about 2 g per kg in research summaries, but individual medical advice overrides general guides.",
     ],
     keyPoints: [
       "Aim for 1.2–2.0 g per kg of body weight if you train.",
@@ -288,6 +383,9 @@ export const SUBCATEGORY_GUIDES: Record<string, SubcategoryGuide> = {
       "Combine dal with rice or roti to improve protein quality.",
       "Soya and paneer are among the richest vegetarian sources.",
       "People with kidney disease should follow their doctor's protein advice.",
+      "Use the protein calculator to set a personal daily target.",
+      "Check the Indian protein ranking for grams per typical serving.",
+      "Powder helps gaps; whole foods should anchor the diet.",
     ],
     links: [
       { href: "/protein-calculator", label: "Protein calculator" },
@@ -301,6 +399,10 @@ export const SUBCATEGORY_GUIDES: Record<string, SubcategoryGuide> = {
     paragraphs: [
       "Fat is essential: it helps you absorb vitamins A, D, E and K, supports hormone production, and makes food satisfying. The issue is calorie density — at 9 kcal per gram, fats add up quickly, especially cooking oil and ghee that are rarely measured.",
       "Most guidelines suggest getting most of your fat from unsaturated sources such as nuts, seeds, mustard oil, groundnut oil and fish, and limiting saturated fat from ghee, butter and fried foods. Ghee in small amounts can fit a healthy diet; the total amount matters most.",
+      "Traditional tadkas use several tablespoons of oil across a day's meals. Measuring one teaspoon per person per sabzi dramatically lowers calories without changing recipes drastically. Non-stick pans and steaming reduce oil needs further.",
+      "Nuts and peanuts are nutritious but easy to overeat. A small handful daily fits most goals; finishing a 200 g packet while watching TV can add 1,000+ kcal. Read peanut nutrition data when budgeting fat and calories.",
+      "Fried street snacks — samosa, pakora, vada — combine refined carbs and absorbed oil. Enjoy them occasionally and account for them in your day rather than treating them as free sides.",
+      "Omega-3 fats from fish or flax and chia seeds support heart health in the context of an overall balanced diet. They do not replace medical treatment for lipid disorders; discuss blood tests with a doctor.",
     ],
     keyPoints: [
       "Fat should typically be around 20–35% of daily calories.",
@@ -308,6 +410,9 @@ export const SUBCATEGORY_GUIDES: Record<string, SubcategoryGuide> = {
       "Rotate cooking oils rather than relying on one.",
       "Limit deep-fried snacks and avoid trans fats (vanaspati).",
       "Include nuts, seeds and, if you eat it, fish regularly.",
+      "Portion nuts; they are calorie-dense despite health benefits.",
+      "Compare ghee nutrition when deciding small daily amounts.",
+      "Balance fried festival foods with lighter home meals nearby.",
     ],
     links: [
       { href: "/foods/ghee", label: "Ghee nutrition" },
@@ -321,6 +426,10 @@ export const SUBCATEGORY_GUIDES: Record<string, SubcategoryGuide> = {
     paragraphs: [
       "Water needs vary with body size, temperature, activity and diet. A common reference is about 2.7 litres a day for women and 3.7 litres for men from all drinks and food combined — but in Indian summers or with heavy training, you may need more. Food usually provides around a fifth of daily water.",
       "For most healthy people, thirst and urine colour are reliable guides. Pale-yellow urine generally means you're drinking enough. During long or hot workouts, sip water regularly and consider electrolytes if you sweat heavily.",
+      "Buttermilk, nimbu pani without excess sugar, coconut water and plain lassi contribute fluids and electrolytes. Sweet packaged drinks hydrate the mouth but add calories and are poor default choices.",
+      "AC offices and long flights dry the air; sip water through the day even if you do not feel sweaty. Caffeine from chai and coffee counts toward fluids in normal amounts; very high intake may disturb sleep more than hydration.",
+      "Athletes doing long runs or two-a-day sessions lose sodium in sweat. Homemade oral rehydration-style drinks or commercial electrolytes during extreme heat can prevent cramps; everyday gym sessions rarely need sports drinks.",
+      "Older adults may feel thirst less sharply. Keeping a bottle visible at the desk or bedside helps. Kidney stones, heart failure and dialysis require individual fluid plans from medical teams — do not apply general litre targets blindly.",
     ],
     keyPoints: [
       "Drink regularly through the day rather than all at once.",
@@ -328,6 +437,9 @@ export const SUBCATEGORY_GUIDES: Record<string, SubcategoryGuide> = {
       "Tea, milk, buttermilk and water-rich foods all count.",
       "Dark urine, headaches and fatigue can be signs of low intake.",
       "People with kidney or heart conditions should follow medical advice on fluids.",
+      "Use the water intake calculator as a starting estimate.",
+      "Limit sugary squashes and soda as main drinks.",
+      "Carry a bottle during commutes in hot weather.",
     ],
     links: [
       { href: "/water-intake-calculator", label: "Water intake calculator" },
@@ -341,6 +453,10 @@ export const SUBCATEGORY_GUIDES: Record<string, SubcategoryGuide> = {
     paragraphs: [
       "For most people, what you eat across the whole day matters far more than what you eat in the hour around training. Get your daily calories and protein right first. Timing becomes useful fine-tuning — helping you train harder and recover better — once the basics are in place.",
       "A meal with carbohydrates and some protein 1–3 hours before training gives energy without discomfort. Afterwards, a normal meal with protein within a few hours supports recovery. Athletes training more than once a day or for long sessions benefit most from careful timing.",
+      "Early-morning lifters who train fasted can do fine on light sessions, but a banana with curd or a small idli portion often improves focus for heavy sets. Evening trainers after office hours should not skip lunch — a proper dal-rice meal hours before the gym beats an empty stomach and rage snacking later.",
+      "Post-workout shakes help when dinner is late after a commute. Whole-food meals still win when timing allows: eggs, roti, chicken curry or paneer sabzi cover protein and carbs together.",
+      "Creatine and caffeine have solid evidence for strength and power in healthy adults. They do not replace sleep or calories. Hydrate with water around caffeinated pre-workout use, especially in summer.",
+      "Competitive athletes with weigh-ins, endurance events or medical conditions need individual plans from sports dietitians. Recreational gym-goers progress on consistent basics long before exotic peri-workout strategies matter.",
     ],
     keyPoints: [
       "Daily protein and calories come first.",
@@ -348,6 +464,9 @@ export const SUBCATEGORY_GUIDES: Record<string, SubcategoryGuide> = {
       "Have a protein-containing meal within a few hours after.",
       "Hydrate before, during and after long or hot sessions.",
       "Creatine and caffeine are among the few well-supported performance supplements.",
+      "Do not skip lunch on gym days after work.",
+      "Simple home meals beat expensive intra-workout rituals for most people.",
+      "Adjust timing if you feel nauseous or sluggish in sessions.",
     ],
     links: [
       { href: "/protein-calculator", label: "Protein calculator" },
@@ -362,69 +481,120 @@ export const SUBCATEGORY_FAQS: Record<string, SubcategoryFaq[]> = {
   "muscle-building/muscle-growth-hypertrophy": [
     { q: "How much muscle can a beginner gain?", a: "It varies widely, but many beginners gain noticeably in their first year when they train consistently and eat enough protein. The rate slows each year after that, which is normal." },
     { q: "Do I need heavy weights to build muscle?", a: "No. Sets of roughly 6–30 reps all build muscle when taken close to failure. Heavier weights mainly build strength; moderate reps are often the most practical for muscle growth." },
+    { q: "How many rest days do I need?", a: "Most muscles recover in 48–72 hours after hard training. Full rest days and sleep matter as much as gym days for growth." },
+    { q: "Can I build muscle training only at home?", a: "Yes, if you progress reps or load with dumbbells, bands or body weight and eat enough protein. Limited load may cap leg development until you add weight." },
+    { q: "Why do I look bigger some days and flat others?", a: "Carb intake, salt, sleep and training pump change how muscles look day to day. Long-term photos and measures show real growth better than daily mirror checks." },
   ],
   "muscle-building/muscle-building-nutrition": [
     { q: "Can vegetarians build muscle on an Indian diet?", a: "Yes. Paneer, curd, dal, soya, milk and whey can cover protein needs. Planning a protein source at every meal is the key habit." },
     { q: "Do I need a calorie surplus to build muscle?", a: "A small surplus makes it easier, especially for lean people. Beginners and people with more body fat can still build muscle at maintenance or in a small deficit." },
+    { q: "Is protein powder necessary?", a: "No. Food can cover your target, but powder helps when appetite is low or meals are irregular." },
+    { q: "How much ghee or oil is okay when bulking?", a: "Measure it. Extra fat adds calories quickly; a small surplus works better than unlimited tadka." },
+    { q: "Should I eat immediately after every workout?", a: "Within a few hours is fine for most people. Total daily protein matters more than the exact minute you eat." },
   ],
   "muscle-building/training-programs": [
     { q: "How many days a week should I train?", a: "Three to four days suits most people. The best number is the one you can keep up every week, because consistency matters more than any single session." },
     { q: "How long should a program last?", a: "Run a program for at least 8–12 weeks. Change it only when progress stalls for several weeks despite good sleep and food, or when your schedule changes." },
+    { q: "What if my gym doesn't have barbells?", a: "Use dumbbells, machines and cables with the same weekly structure. Progress load or reps over time." },
+    { q: "Is cardio bad for muscle gains?", a: "Moderate walking or light cardio supports health and rarely blocks gains. Very high mileage without enough food can slow progress." },
+    { q: "How do I know when to deload?", a: "Drop volume when sleep is poor, joints ache, or weights fall for two weeks despite effort. A planned easy week prevents longer forced breaks." },
   ],
   "muscle-building/beginner-muscle-building": [
     { q: "Should beginners use machines or free weights?", a: "Both work. Machines are easier to learn and safe to push hard; free weights build coordination. Most beginners do well with a mix of the two." },
     { q: "How soon will I see results?", a: "Strength often improves within the first few weeks. Visible muscle changes usually take 2–3 months of consistent training and eating." },
+    { q: "Is soreness a sign of a good workout?", a: "Mild soreness is common early on. You can grow without extreme soreness; judge by progressive loads in your log." },
+    { q: "Do I need supplements as a beginner?", a: "Food and sleep come first. Creatine is optional later; most beginners do not need fat burners or pre-workout stacks." },
+    { q: "Can women follow the same beginner programs?", a: "Yes. Full-body plans with compound lifts suit women and men. Adjust loads to your strength, not stereotypes." },
   ],
   "weight-loss/fat-loss-basics": [
     { q: "How fast can I safely lose fat?", a: "About 0.5–1% of your body weight per week is a sustainable rate for most people. Faster loss is harder to keep up and tends to cost more muscle." },
     { q: "Do I need cardio to lose fat?", a: "No, but it helps. A calorie deficit drives fat loss; walking and cardio make that deficit easier to create and are good for your heart." },
+    { q: "Will I lose muscle while dieting?", a: "Some risk exists in aggressive deficits. High protein, strength training and moderate deficits protect muscle for most people." },
+    { q: "Can I lose fat without giving up rice and roti?", a: "Yes. Measure portions and keep protein high; staples fit when calories are controlled." },
+    { q: "Why does weight jump up after a cheat meal?", a: "Salt and carbs increase water retention for a day or two. It is not the same as gaining fat from one meal." },
   ],
   "weight-loss/calorie-deficit": [
     { q: "Is a 1,200 calorie diet a good idea?", a: "For most adults it's too low to sustain and makes it hard to get enough protein and nutrients. Start with a moderate deficit from your own maintenance calories instead." },
     { q: "Do I have to count calories forever?", a: "No. Tracking for a few weeks teaches you portion sizes. Many people then switch to measuring only a few key items, such as oil, rice and snacks." },
+    { q: "My calculator says one number but I gain on it — why?", a: "Estimates can be high. If weight rises over two to three weeks, lower intake by 100–200 kcal and reassess." },
+    { q: "Should I eat back exercise calories?", a: "Be cautious. Devices overestimate burn. Use exercise for health and modest deficits rather than eating large bonuses." },
+    { q: "Can I use smaller plates to eat less?", a: "They can help psychologically, but measuring portions still gives the clearest control." },
   ],
   "weight-loss/weight-loss-nutrition": [
     { q: "Should I stop eating rice to lose weight?", a: "No. Rice fits a weight-loss diet when the portion is measured. Pair it with dal, vegetables and a protein source to make the meal more filling." },
     { q: "Are fruit sugars bad for weight loss?", a: "Whole fruit is filling, rich in fibre and relatively low in calories. Fruit juice is a different matter — it is easy to drink a lot of calories quickly." },
+    { q: "Is paneer too fatty for a diet?", a: "Paneer is calorie-dense but filling. Smaller portions with vegetables can fit your target." },
+    { q: "What about intermittent fasting instead of changing foods?", a: "Fasting can reduce calories if it suits your schedule. Food quality and totals still matter inside the eating window." },
+    { q: "Are diet sodas okay?", a: "They add few calories and can help some people avoid sweeter drinks. Water and unsweetened tea remain simple defaults." },
   ],
   "weight-loss/diet-meal-planning": [
     { q: "How many meals a day should I eat?", a: "Whatever suits your schedule. Two to four meals all work if total calories and protein are right — choose the pattern that keeps you least hungry." },
     { q: "Can I eat out while following a meal plan?", a: "Yes. Choose dishes with a clear protein source, ask for less oil where possible, and go easy on extras such as naan, fried starters and sweet drinks." },
+    { q: "Do I need different meals every day?", a: "No. Rotating a few breakfasts, lunches and dinners you enjoy makes adherence easier than constant novelty." },
+    { q: "How do I meal plan for a vegetarian family?", a: "Share dal, sabzi and roti; adults measure grains and add paneer, curd or soya for protein." },
+    { q: "Should I prep on Sunday only?", a: "Any batch day works. Prep components you will actually use before busy weekdays." },
   ],
   "weight-loss/walking-daily-activity": [
     { q: "Is 10,000 steps a day necessary?", a: "No. Health benefits rise steadily as steps increase, even well below 10,000. Aim to increase your own daily average gradually." },
     { q: "Is walking better than running for weight loss?", a: "Running burns more per minute, but walking is easier to do daily and recover from. The best choice is the one you'll do most consistently." },
+    { q: "Does walking reduce belly fat specifically?", a: "Walking burns calories and supports a deficit, but you cannot choose where fat leaves first." },
+    { q: "Can I count housework as steps?", a: "Active chores help, but dedicated walking usually adds more predictable volume. Track with a phone or watch for clarity." },
+    { q: "What pace counts as brisk?", a: "You should breathe a little harder but still hold a conversation. Incline slows pace but raises effort." },
   ],
   "weight-loss/intermittent-fasting": [
     { q: "Does fasting burn more fat than regular dieting?", a: "When total calories are the same, studies generally show similar fat loss. Fasting is a way to structure eating, not a shortcut." },
     { q: "Can I train while fasting?", a: "Many people can, especially for light or moderate sessions. If you feel weak or dizzy, eat before training or move your eating window." },
+    { q: "Does lemon water break a fast?", a: "Plain lemon water without sugar is usually fine for weight-loss fasting. Chai with milk and sugar counts as food." },
+    { q: "Is 14:10 good enough?", a: "Shorter windows can still reduce snacking if they help you eat less overall. Match the schedule to your life." },
+    { q: "Will fasting fix insulin resistance?", a: "Weight loss and activity help metabolic health. People with diabetes need medical supervision before changing meal timing." },
   ],
   "weight-loss/weight-loss-plateaus": [
     { q: "Why do I gain weight after one big meal?", a: "Mostly water. Extra salt and carbohydrates make your body hold more water for a day or two. It's not fat, and it passes quickly." },
     { q: "Should I eat more to break a plateau?", a: "Eating at maintenance for a week or two can reduce diet fatigue, but it doesn't speed up your metabolism. Check tracking and activity first." },
+    { q: "Could I be gaining muscle while the scale is flat?", a: "Possible early in lifting. Waist tape and how clothes fit help tell fat loss from recomposition." },
+    { q: "Do I need refeed days every week?", a: "Optional. A planned higher-carb day at maintenance can help adherence; it is not required for everyone." },
+    { q: "When should I see a doctor about a plateau?", a: "If weight has not changed for months despite accurate habits, or you have symptoms like extreme fatigue, get basic checks." },
   ],
   "weight-loss/weight-loss-myths": [
     { q: "Does eating after 8 pm cause weight gain?", a: "Not by itself. Late eating can lead to extra snacking, but if total calories are the same, the clock doesn't change fat loss." },
     { q: "Do fat-burner supplements work?", a: "Most have little or no evidence, and some contain stimulants that can be unsafe. A calorie deficit, protein and activity do the real work." },
+    { q: "Do apple cider vinegar shots melt fat?", a: "No credible evidence shows they replace a calorie deficit. They are fine as a condiment if you like the taste." },
+    { q: "Is brown rice always better than white for fat loss?", a: "Both can fit when portions match. Fibre in brown rice may help fullness, but calories decide weight change." },
+    { q: "Does sweating more mean more fat loss?", a: "Sweat is fluid loss, often replaced when you drink water. Fat loss tracks energy balance over time." },
   ],
   "nutrition/calories-energy": [
     { q: "What's the difference between BMR and TDEE?", a: "BMR is the energy you burn at complete rest. TDEE adds digestion and all your movement, so it's the number to use for daily calorie targets." },
     { q: "Are all calories the same?", a: "For energy balance, yes. But foods differ in how filling they are, their protein and their nutrients, which affects how easy it is to stick to a target." },
+    { q: "Why am I hungry on my calculated maintenance?", a: "The estimate may be low, or your activity varied. Adjust by 100–200 kcal based on a two-week weight trend." },
+    { q: "Do cold showers burn significant calories?", a: "The effect is tiny compared with food intake and daily movement." },
+    { q: "Should I trust restaurant calorie menus?", a: "Treat them as rough guides. Home weighing is more consistent for everyday control." },
   ],
   "nutrition/protein": [
     { q: "Is too much protein harmful?", a: "For healthy people, intakes up to about 2 g per kg of body weight are generally considered safe. People with kidney disease should follow their doctor's advice." },
     { q: "Is plant protein as good as animal protein?", a: "Plant proteins can fully meet your needs when you eat a variety, such as dal with rice or roti, and enough in total." },
+    { q: "How much protein is in one bowl of dal?", a: "It varies by recipe and portion. Use the Indian food database and ranking pages for typical values." },
+    { q: "Can I eat all my protein at dinner?", a: "Total daily protein matters most, but spreading it across meals often improves fullness and training recovery." },
+    { q: "Do I need BCAAs if I eat enough protein?", a: "Generally no. Complete protein foods cover amino acid needs for most exercisers." },
   ],
   "nutrition/dietary-fats": [
     { q: "Is ghee healthy?", a: "Ghee is mostly saturated fat. Small amounts can fit a balanced diet, but using it freely adds many calories. Measure it with a spoon." },
     { q: "Which cooking oil is best?", a: "No single oil is best. Rotating oils such as mustard, groundnut and rice-bran gives a mix of fatty acids. The amount used matters more than the type." },
+    { q: "Are zero-oil diets necessary?", a: "No. Some fat supports hormones and vitamin absorption. Very low-fat diets are hard to sustain and rarely needed for health." },
+    { q: "Is coconut oil good for weight loss?", a: "It is still fat at 9 kcal per gram. It does not override calorie balance." },
+    { q: "How do I cut fat without losing flavour?", a: "Use spices, herbs, lime, yoghurt marinades and grilling instead of deep frying." },
   ],
   "nutrition/hydration": [
     { q: "Do tea and coffee dehydrate you?", a: "Not in normal amounts. Tea and coffee count towards your daily fluid intake, although very large amounts of caffeine have other downsides." },
     { q: "Do I need electrolyte drinks?", a: "Usually not for everyday exercise. They can help during long, hot or very sweaty sessions, or when you've lost fluid through illness." },
+    { q: "How much water before morning yoga?", a: "A glass on waking is enough for light practice. Drink more after if the session is long or hot." },
+    { q: "Can I drink too much water?", a: "Healthy kidneys handle normal intake. Rare overhydration happens with extreme drinking in short periods — follow thirst in daily life." },
+    { q: "Does chamomile tea count as water?", a: "Yes. Unsweetened herbal teas contribute to fluid intake." },
   ],
   "nutrition/sports-nutrition": [
     { q: "Should I train on an empty stomach?", a: "Light sessions are fine for many people, but performance in harder sessions is often better with a meal or snack 1–3 hours before." },
     { q: "What should I eat after a workout?", a: "A normal meal with protein and carbohydrates within a few hours — for example dal-rice with curd, eggs and roti, or a chicken and rice bowl." },
+    { q: "Are pre-workout energy drinks necessary?", a: "No. Coffee or tea plus a balanced meal cover most recreational lifters. Sleep and food come first." },
+    { q: "Should I carb-load for regular gym days?", a: "Not needed. Normal meals with rice or roti fuel typical strength sessions." },
+    { q: "Is chocolate milk a good recovery drink?", a: "It provides carbs and protein in a pinch, but whole meals are preferable when you have time to cook." },
   ],
 };

@@ -4,6 +4,7 @@ import Link from "next/link";
 import { KnowledgeBreadcrumbs } from "@/features/knowledge/components/KnowledgeUi";
 import { fetchFoodsSafe } from "@/features/foods/api/foods";
 import { forGrams, formatG, proteinPer100Kcal, shortName } from "@/features/foods/lib/nutrition";
+import { FoodsListingGuide } from "@/features/knowledge/content/listingGuides";
 import { ogImageUrl } from "@/lib/og/url";
 
 export const revalidate = 3600;
@@ -171,6 +172,8 @@ export default async function FoodsPage() {
           ingredients in grams with macros calculated from the same data.
         </p>
       </section>
+
+      <FoodsListingGuide />
     </main>
   );
 }

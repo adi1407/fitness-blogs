@@ -600,6 +600,7 @@ const ADDED_COLUMNS: [string, string, string][] = [
   ["knowledge_pages", "managed_by", "TEXT NOT NULL DEFAULT 'seed'"],
   ["foods", "image_url", "TEXT NOT NULL DEFAULT ''"],
   ["foods", "image_alt", "TEXT NOT NULL DEFAULT ''"],
+  ["foods", "robots_index", "BOOLEAN NOT NULL DEFAULT TRUE"],
   ["recipes", "image_url", "TEXT NOT NULL DEFAULT ''"],
   ["recipes", "image_alt", "TEXT NOT NULL DEFAULT ''"],
   ["recipes", "prep_minutes", "INT"],

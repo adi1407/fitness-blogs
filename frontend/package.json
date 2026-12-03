@@ -7,7 +7,8 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
-    "images:hubs": "node scripts/optimize-hub-images.mjs"
+    "images:hubs": "node scripts/optimize-hub-images.mjs",
+    "audit:wordcount": "node scripts/wordcount-audit.mjs"
   },
   "dependencies": {
     "@base-ui/react": "^1.8.0",

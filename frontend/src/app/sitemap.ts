@@ -1,4 +1,5 @@
 import type { MetadataRoute } from "next";
+import { SUBCATEGORY_GUIDES } from "@/features/blog/content/subcategoryGuides";
 import { CALCULATOR_CONTENT } from "@/features/tools/content/registry";
 import { resolveApiBase } from "@/lib/api/client";
 import { MUSCLE_GROUPS } from "@/lib/api/knowledge";
@@ -47,6 +48,7 @@ const STATIC_PATHS = [
   "/one-rep-max-calculator",
   "/water-intake-calculator",
   "/steps-to-calories-calculator",
+  // /exercises listing stays indexable after hub deepen; /authors /reviews /programs are noindex for now.
   "/exercises",
   "/foods",
   "/foods/indian",
@@ -135,14 +137,15 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   }
   TRUST_PATHS.forEach((path) => add(path, 0.3, "monthly"));
 
-  const [articles, exercises, recipes, programs, reviews, foods, authors] = await Promise.all([
+  const [articles, exercises, recipes, programs, reviews, foods] = await Promise.all([
     fetchApi<{ articles?: ArticleItem[] }>("/public/articles?limit=500&fields=summary"),
     fetchApi<{ exercises?: PathItem[] }>("/public/exercises?fields=summary"),
     fetchApi<{ recipes?: PathItem[] }>("/public/recipes?fields=summary"),
     fetchApi<{ pages?: PathItem[] }>("/public/knowledge/programs?fields=summary"),
     fetchApi<{ pages?: PathItem[] }>("/public/knowledge/reviews?fields=summary"),
-    fetchApi<{ foods?: { slug: string; updatedAt?: string | null }[] }>("/public/foods"),
-    fetchApi<{ authors?: { slug: string }[] }>("/public/authors"),
+    fetchApi<{ foods?: { slug: string; updatedAt?: string | null; robotsIndex?: boolean }[] }>(
+      "/public/foods",
+    ),
   ]);
 
   const subcategories = new Set<string>();
@@ -151,7 +154,11 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     const path = articlePath(a);
     if (!path) continue;
     if (a.categorySlug && a.subcategorySlug) {
-      subcategories.add(`/blog/${a.categorySlug}/${a.subcategorySlug}`);
+      const hubKey = `${a.categorySlug}/${a.subcategorySlug}`;
+      // Only sitemap hubs that have a deepened essentials guide (others are noindex).
+      if (SUBCATEGORY_GUIDES[hubKey]) {
+        subcategories.add(`/blog/${a.categorySlug}/${a.subcategorySlug}`);
+      }
     }
     add(path, 0.8, "weekly", safeDate(a.updatedAt ?? a.publishedAt));
   }
@@ -185,16 +192,11 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   );
   if (indexableRecipes.length) add("/recipes", 0.7, "weekly");
 
-  const indexablePrograms = (programs?.pages ?? []).filter((p) => p.robotsIndex !== false && p.path);
-  if (indexablePrograms.length) add("/programs", 0.7, "weekly");
-  const indexableReviews = (reviews?.pages ?? []).filter((p) => p.robotsIndex !== false && p.path);
-  if (indexableReviews.length) add("/reviews", 0.7, "weekly");
+  // Listing hubs /programs, /reviews, /authors are temporarily noindex (AdSense mix protection).
+  // Child program/review pages still enter via addItems above.
   for (const f of foods?.foods ?? []) {
+    if (f.robotsIndex === false) continue;
     add(`/foods/${f.slug}`, 0.75, "weekly", safeDate(f.updatedAt));
-  }
-  if (authors?.authors?.length) {
-    add("/authors", 0.4, "monthly");
-    for (const a of authors.authors) add(`/authors/${a.slug}`, 0.4, "monthly");
   }
 
   return entries;

@@ -87,7 +87,11 @@ export async function generateMetadata({
     title,
     description,
     alternates: { canonical: path },
-    robots: articles.length === 0 ? { index: false, follow: true } : undefined,
+    // No guide yet or empty listing → keep out of AdSense indexed mix.
+    robots:
+      articles.length === 0 || !SUBCATEGORY_GUIDES[`${categorySlug}/${subcategorySlug}`]
+        ? { index: false, follow: true }
+        : undefined,
     openGraph: {
       ...OG_DEFAULTS,
       title: `${title} | fitlives`,

@@ -49,4 +49,6 @@ export type FoodSeed = {
   tips: string[];
   relatedSlugs: string[];
   compareSlug?: string;
+  /** When false, public page is noindex and omitted from sitemap. Default true. */
+  robotsIndex?: boolean;
 };
