@@ -125,9 +125,9 @@ export const MUSCLE_GROUP_GUIDES: Record<MuscleGroup, MuscleGroupGuide> = {
   },
   core: {
     anatomy:
-      "The core includes the six-pack muscle (rectus abdominis), the obliques on the sides, the deep transverse abdominis that wraps around like a belt, and the muscles of the lower back and hips. Its main job is to keep the spine stable — resisting arching, twisting and side-bending — so you can transfer force between the legs and upper body.",
+      "The core includes the six-pack muscle (rectus abdominis), the obliques on the sides, the deep transverse abdominis that wraps around like a belt, and the muscles of the lower back and hips. Its main job is to keep the spine stable — resisting arching, twisting and side-bending — so you can transfer force between the legs and upper body. In the gym that means bracing under a squat, staying tall in a farmer carry, and keeping the ribs from flaring when you press overhead. A strong core is less about endless crunches and more about controlling the trunk while the limbs move.",
     volume:
-      "Heavy squats, deadlifts and carries already train the core. Add 2–3 short sessions a week with one anti-extension exercise, one anti-rotation or side exercise and one flexion exercise, 2–3 sets each.",
+      "Heavy squats, deadlifts and carries already train the core hard. Most people only need 2–3 short dedicated sessions a week: one anti-extension drill (dead bug, ab wheel, or plank variations), one anti-rotation or side drill (Pallof press or side plank), and one controlled flexion pattern (hanging knee raise or cable crunch) for 2–3 quality sets each. Place this work at the end of a full-body or upper day, or on a lighter recovery session so it does not steal bracing strength from heavy lifts.",
     session: [
       { slug: "dead-bug", label: "Dead bug", dose: "2 × 8 each side" },
       { slug: "pallof-press", label: "Pallof press", dose: "2 × 10 each side" },
@@ -136,13 +136,17 @@ export const MUSCLE_GROUP_GUIDES: Record<MuscleGroup, MuscleGroupGuide> = {
     ],
     tips: [
       "Quality beats duration — hold good positions, not long sagging ones.",
-      "Breathe steadily during planks and holds.",
-      "Progress by making exercises harder, not just longer.",
-      "Visible abs come from lower body fat, which depends on diet.",
+      "Breathe steadily during planks and holds; do not hold your breath the whole set.",
+      "Progress by making exercises harder (longer lever, slower tempo, less support), not just longer holds.",
+      "Visible abs come from lower body fat, which depends on diet and overall calorie balance.",
+      "If your lower back complains during hanging raises, bend the knees more or switch to dead bugs until control improves.",
+      "Brace as if someone is about to poke your midsection before every heavy squat or hinge.",
     ],
     faq: [
-      { q: "Will core exercises give me a six-pack?", a: "They strengthen the abdominal muscles, but visible abs depend on low body fat, which comes from a calorie deficit over time." },
-      { q: "Are crunches bad for your back?", a: "Not for most healthy people in moderate amounts. A mix of stability exercises and some flexion work is a balanced approach." },
+      { q: "Will core exercises give me a six-pack?", a: "They strengthen the abdominal muscles, but visible abs depend on low body fat, which comes from a calorie deficit over time — not from more crunches alone." },
+      { q: "Are crunches bad for your back?", a: "Not for most healthy people in moderate amounts. A mix of stability exercises and some flexion work is a balanced approach; stop if you feel sharp pain." },
+      { q: "Should I train core every day?", a: "Daily light bracing practice is fine, but hard sets need recovery. Two to three focused sessions a week plus heavy compounds is enough for most lifters." },
+      { q: "Do I need a belt for core strength?", a: "A lifting belt can help on near-max squats and deadlifts, but it does not replace dedicated core work. Learn to brace without a belt first." },
     ],
   },
   cardio: {

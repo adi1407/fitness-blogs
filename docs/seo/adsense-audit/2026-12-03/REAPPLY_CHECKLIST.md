@@ -14,17 +14,17 @@ Do **not** click Request review until every item below is checked after producti
 
 ## Post-deploy (ops)
 
-1. Confirm backend migrations ran on production (`food-copy-enrichments`, `publish-adsense-submitted-queue`).
-2. Confirm Vercel frontend deploy includes hub/food/sitemap changes.
-3. Re-run: `cd frontend && npm run audit:wordcount -- --out ../../docs/seo/adsense-audit/2026-12-03-postdeploy`
+1. [x] Confirm backend migrations ran — sitemap grew **220 → 244** (≈27 new articles live).
+2. [x] Confirm Vercel frontend deploy — `#265` initially failed TS; fixed in `e47a16e` and redeployed successfully.
+3. [x] Re-run audit → `docs/seo/adsense-audit/2026-12-03-postdeploy/` (**fail 1 / warn 94 / pass 149**).
 4. Gate:
-   - **Zero** indexable sitemap URLs under 400 words (legal/trust exempt if still short and already noindex or low priority).
-   - Aim for **&lt;5%** of indexable URLs under 800 words.
-5. Manual spot-check: `/`, 2 pillars, 2 calculators, 3 foods, 2 exercises, 1 recipe, 1 program — pages feel distinct, not duplicated boilerplate.
-6. Confirm no empty AdSense slots (slot env unset = slots render nothing).
-7. Trust pages still live: About, Contact, Privacy, Editorial, Medical/Nutrition disclaimers, Affiliate, Corrections.
-8. GSC → optional sitemap resubmit.
-9. AdSense → Sites → fitlives.in → confirm issues fixed → **Request review once**.
+   - [ ] **Zero** indexable under 400 — **almost** (only `/exercises/core` @ 399). Core guide deepen pending redeploy.
+   - [ ] Aim **&lt;5%** under 800 — **not yet** (~38% warn; mostly exercises/recipes/trust). Mix is much healthier (65 long articles, foods mostly pass).
+5. [ ] Manual spot-check after core fix lands.
+6. [x] Empty AdSense slots — still env-gated (render nothing without slot IDs).
+7. [x] Trust pages still in sitemap / live.
+8. [ ] GSC → optional sitemap resubmit after gate clears.
+9. [ ] AdSense → **Request review once** only after fail=0.
 10. Do **not** re-request while pending.
 
 ## Notes
