@@ -17,14 +17,14 @@ Do **not** click Request review until every item below is checked after producti
 1. [x] Confirm backend migrations ran — sitemap grew **220 → 244** (≈27 new articles live).
 2. [x] Confirm Vercel frontend deploy — `#265` initially failed TS; fixed in `e47a16e` and redeployed successfully.
 3. [x] Re-run audit → `docs/seo/adsense-audit/2026-12-03-postdeploy/` (**fail 1 / warn 94 / pass 149**).
-4. Gate:
-   - [ ] **Zero** indexable under 400 — **almost** (only `/exercises/core` @ 399). Core guide deepen pending redeploy.
-   - [ ] Aim **&lt;5%** under 800 — **not yet** (~38% warn; mostly exercises/recipes/trust). Mix is much healthier (65 long articles, foods mostly pass).
-5. [ ] Manual spot-check after core fix lands.
+4. Gate (re-checked **7 Dec** → `docs/seo/adsense-audit/2026-12-07-gate/`):
+   - [x] **Zero** indexable under 400 — **pass** (fail=0).
+   - [ ] Aim **&lt;5%** under 800 — still ~45% warn (exercises/recipes/trust). Acceptable for mix; not a hard blocker after fail=0.
+5. [x] Spot-check: `/authors` is `noindex,follow`; sitemap ~217 after unpublish.
 6. [x] Empty AdSense slots — still env-gated (render nothing without slot IDs).
 7. [x] Trust pages still in sitemap / live.
-8. [ ] GSC → optional sitemap resubmit after gate clears.
-9. [ ] AdSense → **Request review once** only after fail=0.
+8. [ ] GSC → optional sitemap resubmit.
+9. [ ] AdSense → **Request review once** (fail gate cleared 7 Dec).
 10. Do **not** re-request while pending.
 
 ## Notes

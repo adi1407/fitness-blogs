@@ -1,0 +1,218 @@
+pathname,group,words,robots,status,url
+/contact,trust,124,"index, follow",warn,https://fitlives.in/contact
+/affiliate-disclosure,trust,226,"index, follow",warn,https://fitlives.in/affiliate-disclosure
+/corrections,trust,258,"index, follow",warn,https://fitlives.in/corrections
+/nutrition-disclaimer,trust,286,"index, follow",warn,https://fitlives.in/nutrition-disclaimer
+/medical-disclaimer,trust,404,"index, follow",warn,https://fitlives.in/medical-disclaimer
+/exercises/cardio,exercise,424,"default",warn,https://fitlives.in/exercises/cardio
+/exercises/arms,exercise,432,"default",warn,https://fitlives.in/exercises/arms
+/exercises/back,exercise,439,"default",warn,https://fitlives.in/exercises/back
+/exercises/shoulders,exercise,442,"default",warn,https://fitlives.in/exercises/shoulders
+/exercises/legs,exercise,451,"default",warn,https://fitlives.in/exercises/legs
+/exercises/chest,exercise,470,"default",warn,https://fitlives.in/exercises/chest
+/editorial-policy,trust,520,"index, follow",warn,https://fitlives.in/editorial-policy
+/exercises/cardio/row-erg-steady,exercise,543,"default",warn,https://fitlives.in/exercises/cardio/row-erg-steady
+/exercises/cardio/swim-easy,exercise,545,"default",warn,https://fitlives.in/exercises/cardio/swim-easy
+/blog/nutrition/hydration,blog-hub,547,"default",warn,https://fitlives.in/blog/nutrition/hydration
+/exercises/core/ab-wheel-rollout,exercise,547,"default",warn,https://fitlives.in/exercises/core/ab-wheel-rollout
+/exercises/cardio/assault-bike-sprints,exercise,548,"default",warn,https://fitlives.in/exercises/cardio/assault-bike-sprints
+/exercises/cardio/farmer-carry,exercise,550,"default",warn,https://fitlives.in/exercises/cardio/farmer-carry
+/recipes/masala-fish-tikka-air-fryer,recipe,550,"default",warn,https://fitlives.in/recipes/masala-fish-tikka-air-fryer
+/exercises/core/side-plank,exercise,551,"default",warn,https://fitlives.in/exercises/core/side-plank
+/blog/nutrition/sports-nutrition,blog-hub,552,"default",warn,https://fitlives.in/blog/nutrition/sports-nutrition
+/exercises/cardio/jump-rope,exercise,553,"default",warn,https://fitlives.in/exercises/cardio/jump-rope
+/about,trust,556,"index, follow",warn,https://fitlives.in/about
+/blog/nutrition/dietary-fats,blog-hub,558,"default",warn,https://fitlives.in/blog/nutrition/dietary-fats
+/exercises/core/pallof-press,exercise,561,"default",warn,https://fitlives.in/exercises/core/pallof-press
+/exercises/core/hanging-knee-raise,exercise,566,"default",warn,https://fitlives.in/exercises/core/hanging-knee-raise
+/recipes/grilled-chicken-breast-air-fryer,recipe,568,"default",warn,https://fitlives.in/recipes/grilled-chicken-breast-air-fryer
+/exercises/core/cable-woodchop,exercise,569,"default",warn,https://fitlives.in/exercises/core/cable-woodchop
+/exercises/arms/concentration-curl,exercise,572,"default",warn,https://fitlives.in/exercises/arms/concentration-curl
+/exercises/cardio/stationary-bike-intervals,exercise,572,"default",warn,https://fitlives.in/exercises/cardio/stationary-bike-intervals
+/exercises/core/dead-bug,exercise,573,"default",warn,https://fitlives.in/exercises/core/dead-bug
+/exercises/arms/close-grip-bench-press,exercise,574,"default",warn,https://fitlives.in/exercises/arms/close-grip-bench-press
+/exercises/arms/hammer-curl,exercise,574,"default",warn,https://fitlives.in/exercises/arms/hammer-curl
+/exercises/legs/leg-extension,exercise,578,"default",warn,https://fitlives.in/exercises/legs/leg-extension
+/exercises/legs/leg-curl,exercise,583,"default",warn,https://fitlives.in/exercises/legs/leg-curl
+/blog/weight-loss/weight-loss-plateaus,blog-hub,585,"default",warn,https://fitlives.in/blog/weight-loss/weight-loss-plateaus
+/blog/nutrition/calories-energy,blog-hub,591,"default",warn,https://fitlives.in/blog/nutrition/calories-energy
+/blog/weight-loss/intermittent-fasting,blog-hub,592,"default",warn,https://fitlives.in/blog/weight-loss/intermittent-fasting
+/exercises/shoulders/arnold-press,exercise,593,"default",warn,https://fitlives.in/exercises/shoulders/arnold-press
+/blog/weight-loss/fat-loss-basics,blog-hub,597,"default",warn,https://fitlives.in/blog/weight-loss/fat-loss-basics
+/exercises/core/plank,exercise,601,"default",warn,https://fitlives.in/exercises/core/plank
+/exercises/shoulders/pike-push-up,exercise,601,"default",warn,https://fitlives.in/exercises/shoulders/pike-push-up
+/exercises/shoulders/upright-row-cable,exercise,601,"default",warn,https://fitlives.in/exercises/shoulders/upright-row-cable
+/exercises/legs/walking-lunge,exercise,604,"default",warn,https://fitlives.in/exercises/legs/walking-lunge
+/blog/muscle-building/beginner-muscle-building,blog-hub,608,"default",warn,https://fitlives.in/blog/muscle-building/beginner-muscle-building
+/exercises/arms/triceps-pushdown,exercise,608,"default",warn,https://fitlives.in/exercises/arms/triceps-pushdown
+/blog/weight-loss/weight-loss-myths,blog-hub,609,"default",warn,https://fitlives.in/blog/weight-loss/weight-loss-myths
+/training,pillar,609,"index, follow",warn,https://fitlives.in/training
+/exercises/arms/overhead-triceps-extension,exercise,616,"default",warn,https://fitlives.in/exercises/arms/overhead-triceps-extension
+/exercises/legs/standing-calf-raise,exercise,616,"default",warn,https://fitlives.in/exercises/legs/standing-calf-raise
+/exercises/shoulders/rear-delt-fly,exercise,618,"default",warn,https://fitlives.in/exercises/shoulders/rear-delt-fly
+/blog/weight-loss/walking-daily-activity,blog-hub,620,"default",warn,https://fitlives.in/blog/weight-loss/walking-daily-activity
+/recipes/soya-chaap-tikka-air-fryer,recipe,623,"default",warn,https://fitlives.in/recipes/soya-chaap-tikka-air-fryer
+/exercises/core,exercise,626,"default",warn,https://fitlives.in/exercises/core
+/exercises/back/face-pull,exercise,633,"default",warn,https://fitlives.in/exercises/back/face-pull
+/recipes/tandoori-chicken-air-fryer,recipe,636,"default",warn,https://fitlives.in/recipes/tandoori-chicken-air-fryer
+/exercises/cardio/zone-2-incline-walk,exercise,639,"default",warn,https://fitlives.in/exercises/cardio/zone-2-incline-walk
+/exercises/shoulders/lateral-raise,exercise,641,"default",warn,https://fitlives.in/exercises/shoulders/lateral-raise
+/exercises/legs/leg-press,exercise,642,"default",warn,https://fitlives.in/exercises/legs/leg-press
+/blog/muscle-building/training-programs,blog-hub,644,"default",warn,https://fitlives.in/blog/muscle-building/training-programs
+/blog/weight-loss/diet-meal-planning,blog-hub,646,"default",warn,https://fitlives.in/blog/weight-loss/diet-meal-planning
+/exercises/shoulders/dumbbell-shoulder-press,exercise,647,"default",warn,https://fitlives.in/exercises/shoulders/dumbbell-shoulder-press
+/exercises/legs/bulgarian-split-squat,exercise,653,"default",warn,https://fitlives.in/exercises/legs/bulgarian-split-squat
+/blog/weight-loss/calorie-deficit,blog-hub,654,"default",warn,https://fitlives.in/blog/weight-loss/calorie-deficit
+/exercises/back/lat-pulldown,exercise,654,"default",warn,https://fitlives.in/exercises/back/lat-pulldown
+/exercises/arms/skull-crusher,exercise,659,"default",warn,https://fitlives.in/exercises/arms/skull-crusher
+/exercises/back/single-arm-dumbbell-row,exercise,661,"default",warn,https://fitlives.in/exercises/back/single-arm-dumbbell-row
+/recipes/peanut-chikki-protein-snack,recipe,663,"default",warn,https://fitlives.in/recipes/peanut-chikki-protein-snack
+/exercises/legs/romanian-deadlift,exercise,666,"default",warn,https://fitlives.in/exercises/legs/romanian-deadlift
+/recipes/egg-bhurji-roti,recipe,666,"default",warn,https://fitlives.in/recipes/egg-bhurji-roti
+/tools,pillar,666,"index, follow",warn,https://fitlives.in/tools
+/recipes/greek-yogurt-fruit-bowl,recipe,669,"default",warn,https://fitlives.in/recipes/greek-yogurt-fruit-bowl
+/exercises/back/seated-cable-row,exercise,670,"default",warn,https://fitlives.in/exercises/back/seated-cable-row
+/recipes,recipe,670,"default",warn,https://fitlives.in/recipes
+/recipes/sprout-chaat-bowl,recipe,672,"default",warn,https://fitlives.in/recipes/sprout-chaat-bowl
+/exercises/arms/barbell-curl,exercise,674,"default",warn,https://fitlives.in/exercises/arms/barbell-curl
+/exercises/chest/dumbbell-fly,exercise,683,"default",warn,https://fitlives.in/exercises/chest/dumbbell-fly
+/foods,food,689,"index, follow",warn,https://fitlives.in/foods
+/recipes/moong-chilla-stack,recipe,693,"default",warn,https://fitlives.in/recipes/moong-chilla-stack
+/exercises/back/barbell-row,exercise,698,"default",warn,https://fitlives.in/exercises/back/barbell-row
+/exercises/chest/machine-chest-press,exercise,702,"default",warn,https://fitlives.in/exercises/chest/machine-chest-press
+/exercises/shoulders/overhead-press,exercise,704,"default",warn,https://fitlives.in/exercises/shoulders/overhead-press
+/blog/muscle-building/muscle-building-nutrition,blog-hub,707,"default",warn,https://fitlives.in/blog/muscle-building/muscle-building-nutrition
+/recipes/chicken-stir-fry-veggies,recipe,709,"default",warn,https://fitlives.in/recipes/chicken-stir-fry-veggies
+/recipes/paneer-tikka-air-fryer,recipe,711,"default",warn,https://fitlives.in/recipes/paneer-tikka-air-fryer
+/exercises/chest/chest-dips,exercise,724,"default",warn,https://fitlives.in/exercises/chest/chest-dips
+/blog/weight-loss/weight-loss-nutrition,blog-hub,725,"default",warn,https://fitlives.in/blog/weight-loss/weight-loss-nutrition
+/exercises/back/pull-up,exercise,725,"default",warn,https://fitlives.in/exercises/back/pull-up
+/nutrition/protein,pillar,729,"index, follow",warn,https://fitlives.in/nutrition/protein
+/blog/muscle-building/muscle-growth-hypertrophy,blog-hub,731,"default",warn,https://fitlives.in/blog/muscle-building/muscle-growth-hypertrophy
+/exercises,exercise,732,"index, follow",warn,https://fitlives.in/exercises
+/recipes/paneer-bhurji-high-protein,recipe,733,"default",warn,https://fitlives.in/recipes/paneer-bhurji-high-protein
+/exercises/chest/cable-chest-fly,exercise,747,"default",warn,https://fitlives.in/exercises/chest/cable-chest-fly
+/recipes/dal-rice-protein-plate,recipe,749,"default",warn,https://fitlives.in/recipes/dal-rice-protein-plate
+/exercises/chest/push-ups,exercise,776,"default",warn,https://fitlives.in/exercises/chest/push-ups
+/exercises/legs/back-squat,exercise,779,"default",warn,https://fitlives.in/exercises/legs/back-squat
+/exercises/chest/incline-dumbbell-press,exercise,785,"default",warn,https://fitlives.in/exercises/chest/incline-dumbbell-press
+/muscle-building,pillar,830,"index, follow",pass,https://fitlives.in/muscle-building
+/nutrition,pillar,830,"index, follow",pass,https://fitlives.in/nutrition
+/cookie-policy,trust,832,"index, follow",pass,https://fitlives.in/cookie-policy
+/reviews/how-to-choose-training-shoes,review,870,"default",pass,https://fitlives.in/reviews/how-to-choose-training-shoes
+/programs/home-minimal-equipment,program,874,"default",pass,https://fitlives.in/programs/home-minimal-equipment
+/exercises/back/conventional-deadlift,exercise,887,"default",pass,https://fitlives.in/exercises/back/conventional-deadlift
+/reviews/lifting-belt-when-and-why,review,888,"default",pass,https://fitlives.in/reviews/lifting-belt-when-and-why
+/programs/return-to-gym-week,program,893,"default",pass,https://fitlives.in/programs/return-to-gym-week
+/blog/muscle-building/beginner-muscle-building/beginner-gym-diet-plan/912245706,article,903,"default",pass,https://fitlives.in/blog/muscle-building/beginner-muscle-building/beginner-gym-diet-plan/912245706
+/programs/upper-lower-4-day,program,925,"default",pass,https://fitlives.in/programs/upper-lower-4-day
+/programs/beginner-3-day-full-body,program,929,"default",pass,https://fitlives.in/programs/beginner-3-day-full-body
+/exercises/chest/barbell-bench-press,exercise,936,"default",pass,https://fitlives.in/exercises/chest/barbell-bench-press
+/blog/nutrition/protein,blog-hub,938,"default",pass,https://fitlives.in/blog/nutrition/protein
+/blog/muscle-building/muscle-building-nutrition/how-much-protein-to-build-muscle/418755868,article,948,"default",pass,https://fitlives.in/blog/muscle-building/muscle-building-nutrition/how-much-protein-to-build-muscle/418755868
+/blog/nutrition/protein/100g-paneer-calories-and-protein/529252149,article,993,"default",pass,https://fitlives.in/blog/nutrition/protein/100g-paneer-calories-and-protein/529252149
+/blog/weight-loss/diet-meal-planning/best-dinner-for-weight-loss/537956711,article,996,"default",pass,https://fitlives.in/blog/weight-loss/diet-meal-planning/best-dinner-for-weight-loss/537956711
+/reviews/how-to-choose-protein-powder,review,1007,"default",pass,https://fitlives.in/reviews/how-to-choose-protein-powder
+/blog/nutrition/protein/100g-chicken-breast-calories-and-protein/229426015,article,1018,"default",pass,https://fitlives.in/blog/nutrition/protein/100g-chicken-breast-calories-and-protein/229426015
+/blog/weight-loss/diet-meal-planning/best-breakfast-for-weight-loss/222776708,article,1033,"default",pass,https://fitlives.in/blog/weight-loss/diet-meal-planning/best-breakfast-for-weight-loss/222776708
+/foods/indian,food,1034,"index, follow",pass,https://fitlives.in/foods/indian
+/terms,trust,1038,"index, follow",pass,https://fitlives.in/terms
+/blog/weight-loss/calorie-deficit/how-many-calories-should-i-eat-to-lose-10-kg/185338238,article,1064,"default",pass,https://fitlives.in/blog/weight-loss/calorie-deficit/how-many-calories-should-i-eat-to-lose-10-kg/185338238
+/weight-loss,pillar,1085,"index, follow",pass,https://fitlives.in/weight-loss
+/privacy,trust,1087,"index, follow",pass,https://fitlives.in/privacy
+/blog/weight-loss/weight-loss-nutrition/best-indian-foods-for-weight-loss/676191478,article,1089,"default",pass,https://fitlives.in/blog/weight-loss/weight-loss-nutrition/best-indian-foods-for-weight-loss/676191478
+/blog/weight-loss/fat-loss-basics/how-to-lose-belly-fat/355528441,article,1113,"default",pass,https://fitlives.in/blog/weight-loss/fat-loss-basics/how-to-lose-belly-fat/355528441
+/blog/muscle-building/strength-performance/how-to-increase-bench-press/167295886,article,1121,"default",pass,https://fitlives.in/blog/muscle-building/strength-performance/how-to-increase-bench-press/167295886
+/blog/weight-loss/weight-loss-nutrition/rice-vs-roti-for-weight-loss/785934834,article,1134,"default",pass,https://fitlives.in/blog/weight-loss/weight-loss-nutrition/rice-vs-roti-for-weight-loss/785934834
+/foods/jaggery,food,1142,"index, follow",pass,https://fitlives.in/foods/jaggery
+/nutrition/calories,pillar,1153,"index, follow",pass,https://fitlives.in/nutrition/calories
+/foods/egg-white,food,1155,"index, follow",pass,https://fitlives.in/foods/egg-white
+/foods/buffalo-milk,food,1159,"index, follow",pass,https://fitlives.in/foods/buffalo-milk
+/foods/omelette,food,1168,"index, follow",pass,https://fitlives.in/foods/omelette
+/foods/potato,food,1168,"index, follow",pass,https://fitlives.in/foods/potato
+/foods/cow-milk,food,1171,"index, follow",pass,https://fitlives.in/foods/cow-milk
+/foods/ghee,food,1177,"index, follow",pass,https://fitlives.in/foods/ghee
+/foods/grapes,food,1182,"index, follow",pass,https://fitlives.in/foods/grapes
+/foods/mutton,food,1182,"index, follow",pass,https://fitlives.in/foods/mutton
+/foods/watermelon,food,1191,"index, follow",pass,https://fitlives.in/foods/watermelon
+/bmr-calculator,calculator,1193,"index, follow",pass,https://fitlives.in/bmr-calculator
+/foods/orange,food,1193,"index, follow",pass,https://fitlives.in/foods/orange
+/foods/pomegranate,food,1206,"index, follow",pass,https://fitlives.in/foods/pomegranate
+/foods/chicken-thigh,food,1207,"index, follow",pass,https://fitlives.in/foods/chicken-thigh
+/blog/weight-loss/calorie-deficit/how-to-calculate-your-calorie-deficit/635175506,article,1208,"default",pass,https://fitlives.in/blog/weight-loss/calorie-deficit/how-to-calculate-your-calorie-deficit/635175506
+/foods/spinach,food,1215,"index, follow",pass,https://fitlives.in/foods/spinach
+/foods/apple,food,1221,"index, follow",pass,https://fitlives.in/foods/apple
+/foods/khoa,food,1221,"index, follow",pass,https://fitlives.in/foods/khoa
+/foods/banana,food,1225,"index, follow",pass,https://fitlives.in/foods/banana
+/foods/prawns,food,1225,"index, follow",pass,https://fitlives.in/foods/prawns
+/foods/mango,food,1227,"index, follow",pass,https://fitlives.in/foods/mango
+/foods/papaya,food,1227,"index, follow",pass,https://fitlives.in/foods/papaya
+/foods/walnut,food,1227,"index, follow",pass,https://fitlives.in/foods/walnut
+/macro-calculator,calculator,1232,"index, follow",pass,https://fitlives.in/macro-calculator
+/foods/sweet-potato,food,1238,"index, follow",pass,https://fitlives.in/foods/sweet-potato
+/foods/almonds,food,1241,"index, follow",pass,https://fitlives.in/foods/almonds
+/foods/boiled-egg,food,1245,"index, follow",pass,https://fitlives.in/foods/boiled-egg
+/foods/peanuts,food,1249,"index, follow",pass,https://fitlives.in/foods/peanuts
+/foods/guava,food,1250,"index, follow",pass,https://fitlives.in/foods/guava
+/foods/murmura,food,1253,"index, follow",pass,https://fitlives.in/foods/murmura
+/foods/dates,food,1263,"index, follow",pass,https://fitlives.in/foods/dates
+/foods/rohu,food,1264,"index, follow",pass,https://fitlives.in/foods/rohu
+/foods/paneer,food,1266,"index, follow",pass,https://fitlives.in/foods/paneer
+/blog/nutrition/post-workout-nutrition/post-workout-meal-indian/961710714,article,1269,"default",pass,https://fitlives.in/blog/nutrition/post-workout-nutrition/post-workout-meal-indian/961710714
+/foods/cashew,food,1275,"index, follow",pass,https://fitlives.in/foods/cashew
+/foods/chicken-breast,food,1284,"index, follow",pass,https://fitlives.in/foods/chicken-breast
+/blog/nutrition/pre-workout-nutrition/pre-workout-meal-indian/825092891,article,1285,"default",pass,https://fitlives.in/blog/nutrition/pre-workout-nutrition/pre-workout-meal-indian/825092891
+/foods/green-peas,food,1285,"index, follow",pass,https://fitlives.in/foods/green-peas
+/foods/suji,food,1297,"index, follow",pass,https://fitlives.in/foods/suji
+/steps-to-calories-calculator,calculator,1301,"index, follow",pass,https://fitlives.in/steps-to-calories-calculator
+/bmi-calculator,calculator,1303,"index, follow",pass,https://fitlives.in/bmi-calculator
+/body-fat-calculator,calculator,1311,"index, follow",pass,https://fitlives.in/body-fat-calculator
+/foods/dalia,food,1314,"index, follow",pass,https://fitlives.in/foods/dalia
+/foods/roti,food,1314,"index, follow",pass,https://fitlives.in/foods/roti
+/foods/bajra,food,1318,"index, follow",pass,https://fitlives.in/foods/bajra
+/foods/quinoa,food,1319,"index, follow",pass,https://fitlives.in/foods/quinoa
+/tdee-calculator,calculator,1322,"index, follow",pass,https://fitlives.in/tdee-calculator
+/foods/ragi,food,1328,"index, follow",pass,https://fitlives.in/foods/ragi
+/foods/jowar,food,1337,"index, follow",pass,https://fitlives.in/foods/jowar
+/foods/rajma,food,1337,"index, follow",pass,https://fitlives.in/foods/rajma
+/foods/poha,food,1349,"index, follow",pass,https://fitlives.in/foods/poha
+/foods/masoor-dal,food,1355,"index, follow",pass,https://fitlives.in/foods/masoor-dal
+/foods/chana-dal,food,1362,"index, follow",pass,https://fitlives.in/foods/chana-dal
+/foods/kala-chana,food,1366,"index, follow",pass,https://fitlives.in/foods/kala-chana
+/foods/toor-dal,food,1369,"index, follow",pass,https://fitlives.in/foods/toor-dal
+/foods/moong-dal,food,1374,"index, follow",pass,https://fitlives.in/foods/moong-dal
+/foods/rice,food,1376,"index, follow",pass,https://fitlives.in/foods/rice
+/foods/brown-rice,food,1390,"index, follow",pass,https://fitlives.in/foods/brown-rice
+/foods/soybean,food,1390,"index, follow",pass,https://fitlives.in/foods/soybean
+/foods/indian/protein-ranking,food,1412,"index, follow",pass,https://fitlives.in/foods/indian/protein-ranking
+/water-intake-calculator,calculator,1424,"index, follow",pass,https://fitlives.in/water-intake-calculator
+/blog/weight-loss/calorie-deficit/how-many-calories-should-i-eat-to-lose-weight/793576630,article,1425,"default",pass,https://fitlives.in/blog/weight-loss/calorie-deficit/how-many-calories-should-i-eat-to-lose-weight/793576630
+/one-rep-max-calculator,calculator,1434,"index, follow",pass,https://fitlives.in/one-rep-max-calculator
+/protein-calculator,calculator,1458,"index, follow",pass,https://fitlives.in/protein-calculator
+/calorie-deficit-calculator,calculator,1478,"index, follow",pass,https://fitlives.in/calorie-deficit-calculator
+/blog/weight-loss/walking-daily-activity/does-walking-help-you-lose-weight/727382084,article,1489,"default",pass,https://fitlives.in/blog/weight-loss/walking-daily-activity/does-walking-help-you-lose-weight/727382084
+/blog/nutrition/protein/how-much-protein-do-you-need-per-day/210790133,article,1496,"default",pass,https://fitlives.in/blog/nutrition/protein/how-much-protein-do-you-need-per-day/210790133
+/blog/nutrition/protein/high-protein-vegetarian-indian-breakfast/472238905,article,1559,"default",pass,https://fitlives.in/blog/nutrition/protein/high-protein-vegetarian-indian-breakfast/472238905
+/blog/nutrition/protein/soya-chunks-protein/193800026,article,1582,"default",pass,https://fitlives.in/blog/nutrition/protein/soya-chunks-protein/193800026
+/blog/nutrition/protein/protein-for-beginners/499825057,article,1593,"default",pass,https://fitlives.in/blog/nutrition/protein/protein-for-beginners/499825057
+/blog/weight-loss/weight-loss-nutrition/oats-vs-poha-for-weight-loss/793382439,article,1617,"default",pass,https://fitlives.in/blog/weight-loss/weight-loss-nutrition/oats-vs-poha-for-weight-loss/793382439
+/blog/nutrition/protein/is-too-much-protein-bad-for-kidneys/966987471,article,1707,"default",pass,https://fitlives.in/blog/nutrition/protein/is-too-much-protein-bad-for-kidneys/966987471
+/blog/muscle-building/muscle-growth-hypertrophy/how-long-does-it-take-to-build-muscle/739011960,article,1708,"default",pass,https://fitlives.in/blog/muscle-building/muscle-growth-hypertrophy/how-long-does-it-take-to-build-muscle/739011960
+/blog,pillar,1807,"index, follow",pass,https://fitlives.in/blog
+/blog/nutrition/protein/2-eggs-calories-and-protein/730841068,article,1832,"default",pass,https://fitlives.in/blog/nutrition/protein/2-eggs-calories-and-protein/730841068
+/blog/weight-loss/walking-daily-activity/how-many-steps-a-day-to-lose-weight/950924363,article,1893,"default",pass,https://fitlives.in/blog/weight-loss/walking-daily-activity/how-many-steps-a-day-to-lose-weight/950924363
+/blog/nutrition/sports-nutrition/protein-before-or-after-workout/887645991,article,1967,"default",pass,https://fitlives.in/blog/nutrition/sports-nutrition/protein-before-or-after-workout/887645991
+/blog/weight-loss/strength-training-weight-loss/strength-training-for-fat-loss/478521860,article,1995,"default",pass,https://fitlives.in/blog/weight-loss/strength-training-weight-loss/strength-training-for-fat-loss/478521860
+/blog/nutrition/protein/best-high-protein-indian-foods/414579475,article,2020,"default",pass,https://fitlives.in/blog/nutrition/protein/best-high-protein-indian-foods/414579475
+/blog/nutrition/hydration/how-much-water-should-you-drink/225187540,article,2077,"default",pass,https://fitlives.in/blog/nutrition/hydration/how-much-water-should-you-drink/225187540
+/calorie-calculator,calculator,2180,"index, follow",pass,https://fitlives.in/calorie-calculator
+/blog/weight-loss/weight-loss-nutrition/is-paneer-good-for-weight-loss/284837231,article,2188,"default",pass,https://fitlives.in/blog/weight-loss/weight-loss-nutrition/is-paneer-good-for-weight-loss/284837231
+/,home,2221,"index, follow",pass,https://fitlives.in
+/blog/weight-loss/weight-loss-myths/is-rice-good-for-weight-loss/811984222,article,2349,"default",pass,https://fitlives.in/blog/weight-loss/weight-loss-myths/is-rice-good-for-weight-loss/811984222
+/blog/weight-loss/diet-meal-planning/indian-diet-plan-for-weight-loss/859354254,article,2441,"default",pass,https://fitlives.in/blog/weight-loss/diet-meal-planning/indian-diet-plan-for-weight-loss/859354254
+/blog/nutrition/dietary-fats/is-ghee-good-for-you/466554465,article,2670,"default",pass,https://fitlives.in/blog/nutrition/dietary-fats/is-ghee-good-for-you/466554465
+/blog/muscle-building/training-programs/what-is-progressive-overload/399232323,article,2689,"default",pass,https://fitlives.in/blog/muscle-building/training-programs/what-is-progressive-overload/399232323
+/blog/nutrition/calories-energy/maintenance-calories/561064519,article,2737,"default",pass,https://fitlives.in/blog/nutrition/calories-energy/maintenance-calories/561064519
+/blog/weight-loss/intermittent-fasting/does-intermittent-fasting-work/723207649,article,2783,"default",pass,https://fitlives.in/blog/weight-loss/intermittent-fasting/does-intermittent-fasting-work/723207649
+/blog/muscle-building/muscle-building-nutrition/is-creatine-safe/528774226,article,3444,"default",pass,https://fitlives.in/blog/muscle-building/muscle-building-nutrition/is-creatine-safe/528774226
+/blog/weight-loss/weight-loss-plateaus/why-am-i-not-losing-weight/686723666,article,3549,"default",pass,https://fitlives.in/blog/weight-loss/weight-loss-plateaus/why-am-i-not-losing-weight/686723666
