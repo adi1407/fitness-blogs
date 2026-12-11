@@ -224,6 +224,26 @@ export const SEO_META: Record<string, { metaTitle: string; metaDescription: stri
     metaDescription:
       "How much protein for weight loss? Simple g/kg targets by body weight, why protein helps in a deficit, and how to hit it with Indian veg and non-veg meals.",
   },
+  "calories-in-one-potato": {
+    metaTitle: "Calories in 1 Potato (Boiled, Baked, Fries)",
+    metaDescription:
+      "How many calories in one potato? Small, medium and large aloo for boiled, baked, mashed and fries, with Indian cooking tips and IFCT numbers.",
+  },
+  "calories-in-1-litre-cow-milk": {
+    metaTitle: "Calories in 1 Litre Cow Milk",
+    metaDescription:
+      "Calories in 1 litre cow milk plus protein and fat: per litre, per glass and vs buffalo or toned milk, with IFCT 2017 numbers and Indian tracking tips.",
+  },
+  "calories-in-dates": {
+    metaTitle: "Dates Calories: Per Date & Per 100 g",
+    metaDescription:
+      "Calories in dates (khejur): per date, per 3 dates and per 100 g, plus fresh vs dry, workout snack ideas and how to keep portions honest.",
+  },
+  "calories-in-1-teaspoon-ghee": {
+    metaTitle: "1 Teaspoon Ghee Calories (With Tbsp)",
+    metaDescription:
+      "Calories in 1 teaspoon of ghee and 1 tablespoon, how free-pouring compares, ghee vs oil, and how to keep ghee in an Indian fat-loss or maintenance diet.",
+  },
 };
 
 type SeoRewrite = {

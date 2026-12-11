@@ -21,6 +21,7 @@ import { batch17 } from "./intentArticles/batch17";
 import { batch18 } from "./intentArticles/batch18";
 import { batch19 } from "./intentArticles/batch19";
 import { batch20 } from "./intentArticles/batch20";
+import { batch21 } from "./intentArticles/batch21";
 import { coverForSlug } from "./intentArticles/covers";
 import type { IntentArticleDef } from "./intentArticles/helpers";
 import { SEO_META } from "./intentArticles/seoMeta";
@@ -46,6 +47,7 @@ export const INTENT_ARTICLES: IntentArticleDef[] = [
   ...batch18,
   ...batch19,
   ...batch20,
+  ...batch21,
 ];
 const ARTICLES = INTENT_ARTICLES;
 
