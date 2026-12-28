@@ -10,6 +10,7 @@ import { MemberAuthProvider } from "@/features/auth/MemberAuthContext";
 import { CookieConsentProvider } from "@/features/cookies/CookieConsentContext";
 import { CookieBanner } from "@/components/shared/CookieBanner";
 import { JsonLd } from "@/components/seo/JsonLd";
+import { SeasonInit } from "@/features/season/SeasonInit";
 import { BRAND_NAME, BRAND_SLOGAN } from "@/lib/brand";
 import { ADSENSE_CLIENT } from "@/lib/ads/adsense";
 import { SOCIAL_SAME_AS } from "@/lib/social";
@@ -131,8 +132,11 @@ export default function RootLayout({
     <html
       lang="en-IN"
       className={`${robotoSlab.variable} h-full antialiased font-sans`}
+      // SeasonInit adds data-season before React hydrates.
+      suppressHydrationWarning
     >
       <head>
+        <SeasonInit />
         <GoogleConsentInit />
       </head>
       <body className="min-h-full flex flex-col font-sans bg-background text-foreground">
