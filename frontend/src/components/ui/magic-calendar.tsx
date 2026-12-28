@@ -5,7 +5,7 @@ import {
   motion,
   useInView,
   useReducedMotion,
-} from "framer-motion";
+} from "motion/react";
 import {
   type CSSProperties,
   type KeyboardEvent as RKeyboardEvent,
@@ -119,8 +119,10 @@ function useSound(enabled: boolean, volume: number): Sound {
     };
   }, [enabled]);
   const on = useRef(enabled);
+  // eslint-disable-next-line react-hooks/refs -- read only when a sound plays
   on.current = enabled;
   const vol = useRef(volume);
+  // eslint-disable-next-line react-hooks/refs -- read only when a sound plays
   vol.current = Math.max(0, Math.min(1, volume));
   return useMemo(() => {
     const live = () => {
@@ -585,6 +587,9 @@ const Duo = ({
   </svg>
 );
 
+// One shared array: a new default on each render would recompute every month.
+const NO_MOMENTS: CalendarMoment[] = [];
+
 const MONTHS = [
   "January",
   "February",
@@ -860,7 +865,7 @@ const FESTS: Fest[] = [
     on: fixed(6, 1),
   },
   {
-    title: "Independence Day",
+    title: "US Independence Day",
     effect: "fireworks",
     icon: "flag",
     color: "#0a84ff",
@@ -1209,7 +1214,7 @@ const SCENES: Record<string, { night: boolean; bg: string }> = {
  */
 export default function MagicCalendar({
   birthday = { month: 11, day: 21, name: "Maya" },
-  moments: extra = [],
+  moments: extra = NO_MOMENTS,
   weekStart = 0,
   sound = true,
   volume = 0.8,
@@ -1282,12 +1287,14 @@ export default function MagicCalendar({
   const [which, setWhich] = useState(0);
   const monthMoments = useMemo(
     () => momentsOf(view.y, view.m),
+    // eslint-disable-next-line react-hooks/exhaustive-deps
     [view.y, view.m, birthday?.month, birthday?.day, birthday?.name, extra],
-  ); // eslint-disable-line react-hooks/exhaustive-deps
+  );
   const selList = useMemo(
     () => momentsOf(sel.y, sel.m).get(sel.d) ?? [],
+    // eslint-disable-next-line react-hooks/exhaustive-deps
     [sel, birthday?.month, birthday?.day, birthday?.name, extra],
-  ); // eslint-disable-line react-hooks/exhaustive-deps
+  );
   const selMoment = selList.length ? selList[which % selList.length] : null;
   const scene = selMoment
     ? (SCENES[selMoment.scene ?? selMoment.effect] ?? null)
@@ -1652,7 +1659,7 @@ export default function MagicCalendar({
                 exit={reduce ? { opacity: 0 } : { opacity: 0, y: -dir * 18 }}
                 transition={{ type: "spring", stiffness: 360, damping: 34 }}
                 className="absolute inset-0 truncate text-[25px] leading-10 tracking-[-0.035em] min-[400px]:text-[29px]"
-                aria-live="polite"
+                aria-live={autoplay ? "off" : "polite"}
               >
                 <span
                   className="font-semibold"
@@ -1969,7 +1976,7 @@ export default function MagicCalendar({
         aria-hidden="true"
         className="pointer-events-none absolute inset-0 h-full w-full"
       />
-      <div className="sr-only" aria-live="polite">
+      <div className="sr-only" aria-live={autoplay ? "off" : "polite"}>
         {selMoment ? `${selMoment.title}` : ""}
       </div>
     </div>
@@ -3101,7 +3108,8 @@ function drawPetal(
         (th > Math.PI * 0.3 && th < Math.PI * 0.7 ? 0.55 : 1);
       const x = Math.cos(th) * r,
         y = Math.sin(th) * r;
-      i ? g.lineTo(x, y) : g.moveTo(x, y);
+      if (i) g.lineTo(x, y);
+      else g.moveTo(x, y);
     }
     g.closePath();
     g.fill();
@@ -3121,9 +3129,8 @@ function drawPetal(
       const th = (i / N) * Math.PI * 2;
       const r =
         s * (0.8 + 0.2 * Math.sin(th * 9)) * (0.92 + 0.08 * Math.sin(th * 23));
-      i
-        ? g.lineTo(Math.cos(th) * r, Math.sin(th) * r)
-        : g.moveTo(Math.cos(th) * r, Math.sin(th) * r);
+      if (i) g.lineTo(Math.cos(th) * r, Math.sin(th) * r);
+      else g.moveTo(Math.cos(th) * r, Math.sin(th) * r);
     }
     g.closePath();
     g.fill();
@@ -3641,9 +3648,8 @@ function crescentFx({ W, H, ox, oy, sfx }: Ctx): Fx {
     for (let k = 0; k < 8; k++) {
       const r = k % 2 ? s * 0.28 : s,
         th = (k / 8) * Math.PI * 2;
-      k
-        ? g.lineTo(Math.cos(th) * r, Math.sin(th) * r)
-        : g.moveTo(Math.cos(th) * r, Math.sin(th) * r);
+      if (k) g.lineTo(Math.cos(th) * r, Math.sin(th) * r);
+      else g.moveTo(Math.cos(th) * r, Math.sin(th) * r);
     }
     g.closePath();
     g.fill();
