@@ -1,0 +1,67 @@
+/*
+  New Year 2027 theme. SeasonInit sets html[data-season="new-year"] before first
+  paint; without it every `.ny-only` element stays hidden.
+*/
+
+html:not([data-season="new-year"]) .ny-only {
+  display: none !important;
+}
+
+/* ── Home band ── */
+.ny-band {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  color: #ffffff;
+  background:
+    radial-gradient(60% 55% at 50% 108%, rgb(255 152 0 / 0.38), transparent 70%),
+    linear-gradient(180deg, #0a0a0a 0%, #120d05 60%, #241503 100%);
+}
+
+.ny-stars {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-image:
+    radial-gradient(circle at 20px 30px, rgb(255 255 255 / 0.8) 0 1px, transparent 1.5px),
+    radial-gradient(circle at 130px 90px, rgb(255 213 79 / 0.8) 0 1px, transparent 1.5px),
+    radial-gradient(circle at 210px 40px, rgb(255 255 255 / 0.5) 0 1px, transparent 1.5px),
+    radial-gradient(circle at 80px 160px, rgb(255 255 255 / 0.45) 0 1px, transparent 1.5px);
+  background-size: 260px 200px;
+  mask-image: linear-gradient(180deg, black, transparent 75%);
+}
+
+/* Countdown and "Happy 2027" share this height, so midnight doesn't move the page. */
+.ny-clock {
+  display: flex;
+  min-height: 6.5rem;
+  align-items: center;
+}
+
+@media (min-width: 640px) {
+  .ny-clock {
+    min-height: 8rem;
+  }
+}
+
+/* ── Fireworks sky: the whole band beside the calendar, only the top when stacked. ── */
+.ny-sky {
+  position: absolute;
+  inset: 0 0 auto;
+  height: 26rem;
+  pointer-events: none;
+  mask-image: linear-gradient(180deg, black 70%, transparent);
+}
+
+@media (min-width: 1024px) {
+  .ny-sky {
+    height: 100%;
+  }
+}
+
+/* ── Motion ── */
+@media (prefers-reduced-motion: reduce) {
+  .ny-motion-only {
+    display: none !important;
+  }
+}

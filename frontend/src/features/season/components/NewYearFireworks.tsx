@@ -1,0 +1,32 @@
+"use client";
+
+import { useRef } from "react";
+import dynamic from "next/dynamic";
+import { useInView } from "motion/react";
+import type { FireworksHandle } from "@/components/ui/fancy-fireworks-hdr";
+import { FIREWORK_COLORS } from "../config";
+import { useSeasonEffects } from "../useSeason";
+
+// Browser only (WebGPU, else WebGL2). A device with neither just shows the starry band.
+const FireworksHdr = dynamic(() => import("@/components/ui/fancy-fireworks-hdr"), { ssr: false });
+
+/** By default bursts avoid the middle of the sky; here the whole sky is free. */
+const openWholeSky = (handle: FireworksHandle) => handle.setKeepClear(null);
+
+/**
+ * The home band's sky. Fires by itself and wherever the band is tapped. Downloads
+ * as it nears the screen, sleeps off-screen, and unmounts when effects are paused.
+ */
+export function NewYearFireworks() {
+  const skyRef = useRef<HTMLDivElement>(null);
+  const isNear = useInView(skyRef, { once: true, margin: "300px" });
+  const effects = useSeasonEffects();
+
+  return (
+    <div ref={skyRef} className="ny-sky" aria-hidden="true">
+      {isNear && effects ? (
+        <FireworksHdr palette={FIREWORK_COLORS} ambientIntensity={0.6} onReady={openWholeSky} />
+      ) : null}
+    </div>
+  );
+}
