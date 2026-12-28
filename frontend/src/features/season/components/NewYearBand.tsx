@@ -5,6 +5,7 @@ import { ArrowRight, Dumbbell, Flame, Salad } from "lucide-react";
 import { GOALS_2027, SEASON_YEAR } from "../config";
 import { splitCountdown, useSeasonActive, useSecondsLeft } from "../useSeason";
 import { EffectsToggle } from "./EffectsToggle";
+import { NewYearCalendar } from "./NewYearCalendar";
 import { NewYearSnow } from "./NewYearSnow";
 
 const GOAL_ICONS = {
@@ -112,6 +113,7 @@ export function NewYearBand() {
           <EffectsToggle className="mt-6 text-white/70 hover:text-white" />
         </div>
 
+        <NewYearCalendar />
       </div>
     </section>
   );
