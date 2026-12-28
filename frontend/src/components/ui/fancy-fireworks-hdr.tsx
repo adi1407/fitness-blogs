@@ -544,10 +544,6 @@ export function deathGate(lifeT: number): number {
 function srgbToLinear(c: number): number {
 	return c <= 0.04045 ? c / 12.92 : Math.pow((c + 0.055) / 1.055, 2.4);
 }
-function linearToSrgb(c: number): number {
-	const x = Math.max(0, c);
-	return x <= 0.0031308 ? x * 12.92 : 1.055 * Math.pow(x, 1 / 2.4) - 0.055;
-}
 
 /** Parse `#rrggbb` to linear RGB. Falls back to white on malformed input. */
 export function hexToLinearRgb(hex: string): Rgb {
@@ -1728,7 +1724,7 @@ export function createSim(opts: SimOptions): Sim {
 				stepSeeker(base, dt);
 			} else {
 				integrate(base, type, dt, w);
-				if (type === TYPE.SMOKE) stepSmoke(base, dt);
+				if (type === TYPE.SMOKE) stepSmoke(base);
 			}
 
 			pool[base + F.age] = pool[base + F.age]! + dt;
@@ -1828,7 +1824,6 @@ export function createSim(opts: SimOptions): Sim {
 		const releaseDelay = pool[base + F.dragScale]!;
 		const tX = pool[base + F.targetX]!;
 		const tY = pool[base + F.targetY]!;
-		const seed = pool[base + F.seed]!;
 
 		if (age < 0.08) {
 			// Pop phase: ballistic toward target, mild drag, no gravity (§5.1).
@@ -1867,7 +1862,7 @@ export function createSim(opts: SimOptions): Sim {
 		}
 	}
 
-	function stepSmoke(base: number, _dt: number) {
+	function stepSmoke(base: number) {
 		// Two-stage expand: grow size toward 0.05 over life (§2.2 / §3.5).
 		const lifeT = pool[base + F.ttl]! > 0 ? pool[base + F.age]! / pool[base + F.ttl]! : 1;
 		pool[base + F.size] = lerp(0.01, 0.05, Math.min(1, lifeT));
@@ -2322,7 +2317,7 @@ export async function startWebGpuFireworks(
 			lost = true;
 		});
 
-		const module = device.createShaderModule({ code: WGSL });
+		const shaderModule = device.createShaderModule({ code: WGSL });
 		let renderScale = opts.renderScale ?? 1;
 		const instanceCapacity = Math.max(1, opts.maxInstances);
 		let exposure = webgpuRendererClampExposure(opts.exposure ?? EXPOSURE_AMBIENT);
@@ -2341,15 +2336,15 @@ export async function startWebGpuFireworks(
 
 		const decayPipeline = device.createRenderPipeline({
 			layout: device.createPipelineLayout({ bindGroupLayouts: [fsLayout] }),
-			vertex: { module, entryPoint: "vs_fullscreen" },
-			fragment: { module, entryPoint: "fs_decay", targets: [{ format: ACCUM_FORMAT }] },
+			vertex: { module: shaderModule, entryPoint: "vs_fullscreen" },
+			fragment: { module: shaderModule, entryPoint: "fs_decay", targets: [{ format: ACCUM_FORMAT }] },
 			primitive: { topology: "triangle-list" },
 		});
 
 		const particlePipeline = device.createRenderPipeline({
 			layout: device.createPipelineLayout({ bindGroupLayouts: [particleLayout] }),
 			vertex: {
-				module,
+				module: shaderModule,
 				entryPoint: "vs_particle",
 				buffers: [
 					{
@@ -2365,7 +2360,7 @@ export async function startWebGpuFireworks(
 				],
 			},
 			fragment: {
-				module,
+				module: shaderModule,
 				entryPoint: "fs_particle",
 				targets: [
 					{
@@ -2382,8 +2377,8 @@ export async function startWebGpuFireworks(
 
 		const displayPipeline = device.createRenderPipeline({
 			layout: device.createPipelineLayout({ bindGroupLayouts: [fsLayout] }),
-			vertex: { module, entryPoint: "vs_fullscreen" },
-			fragment: { module, entryPoint: "fs_display", targets: [{ format: ACCUM_FORMAT }] },
+			vertex: { module: shaderModule, entryPoint: "vs_fullscreen" },
+			fragment: { module: shaderModule, entryPoint: "fs_display", targets: [{ format: ACCUM_FORMAT }] },
 			primitive: { topology: "triangle-list" },
 		});
 
@@ -2992,9 +2987,6 @@ export function startWebGl2Fireworks(
 
 	let renderScale = opts.renderScale ?? 1;
 	const instanceCapacity = Math.max(1, opts.maxInstances);
-	// Accepted for API parity; the SDR path never applies exposure (§7.1), so it
-	// is only stored for potential diagnostics.
-	let exposure = webgl2RendererClampExposure(opts.exposure ?? EXPOSURE_AMBIENT);
 
 	let destroyed = false;
 	let lost = false;
@@ -3189,11 +3181,9 @@ export function startWebGl2Fireworks(
 	function frame(
 		dt: number,
 		instanceData: Float32Array<ArrayBuffer>,
-		liveCount: number,
-		uniforms: FrameUniforms
+		liveCount: number
 	) {
 		if (destroyed || lost) return;
-		exposure = webgl2RendererClampExposure(uniforms.exposure);
 		const count = Math.max(0, Math.min(liveCount, instanceCapacity));
 		const fade = Math.exp(-TRAIL_FADE_RATE * Math.max(0, dt));
 		const aspect = canvas.width / Math.max(1, canvas.height);
@@ -3310,11 +3300,6 @@ export function startWebGl2Fireworks(
 			cleanupPartial();
 		},
 	};
-}
-
-function webgl2RendererClampExposure(v: number): number {
-	if (!Number.isFinite(v)) return 1;
-	return Math.max(1, Math.min(4, v));
 }
 
 /** Props for {@link FireworksHdr}. */
