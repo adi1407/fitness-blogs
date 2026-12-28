@@ -29,6 +29,7 @@ import { useMemberAuth } from "@/features/auth/MemberAuthContext";
 import { BrandLogo } from "@/components/shared/BrandLogo";
 import { SocialFollow } from "@/components/shared/SocialFollow";
 import { BRAND_NAME } from "@/lib/brand";
+import { NavbarConfetti } from "@/features/season/components/NavbarConfetti";
 
 const PRIMARY_NAV = [
   { label: "Home", href: "/" },
@@ -291,6 +292,8 @@ export function SiteHeader() {
           })}
         </nav>
       </div>
+
+      <NavbarConfetti />
 
       {/* Mobile slide-over — portaled so it escapes the header's stacking context */}
       {mounted
