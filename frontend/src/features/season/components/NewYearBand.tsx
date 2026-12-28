@@ -6,6 +6,7 @@ import { GOALS_2027, SEASON_YEAR } from "../config";
 import { splitCountdown, useSeasonActive, useSecondsLeft } from "../useSeason";
 import { EffectsToggle } from "./EffectsToggle";
 import { NewYearCalendar } from "./NewYearCalendar";
+import { NewYearFireworks } from "./NewYearFireworks";
 import { NewYearSnow } from "./NewYearSnow";
 
 const GOAL_ICONS = {
@@ -64,6 +65,7 @@ export function NewYearBand() {
   return (
     <section className="ny-only ny-band" aria-labelledby="ny-band-title">
       <div className="ny-stars" aria-hidden="true" />
+      <NewYearFireworks />
       <NewYearSnow />
       <div className="fk-page relative grid grid-cols-1 items-center gap-12 py-14 text-center sm:py-20 lg:grid-cols-[minmax(0,1fr)_400px] lg:gap-16 lg:text-left">
         <div>
