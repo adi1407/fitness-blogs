@@ -21,24 +21,3 @@ export const CONFETTI_COLORS = ["#FF9800", "#FFC107", "#F5C542", "#FFB74D", "#F5
 
 /** Home band fireworks. The engine cycles through exactly four. */
 export const FIREWORK_COLORS = ["#FF9800", "#FFC107", "#FF6D00", "#FFD54F"];
-
-export const GOALS_2027 = [
-  {
-    id: "lose-fat",
-    label: "Lose fat",
-    blurb: "Find your daily calorie deficit",
-    href: "/calorie-deficit-calculator",
-  },
-  {
-    id: "build-muscle",
-    label: "Build muscle",
-    blurb: "See how much protein you need",
-    href: "/protein-calculator",
-  },
-  {
-    id: "eat-better",
-    label: "Eat better",
-    blurb: "Compare calories and protein in Indian foods",
-    href: "/foods/indian",
-  },
-] as const;
