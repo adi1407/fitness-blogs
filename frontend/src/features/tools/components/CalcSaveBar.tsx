@@ -1,9 +1,10 @@
 "use client";
 
-import { useState } from "react";
+import { useRef, useState } from "react";
 import Link from "next/link";
 import { Check, Loader2, X } from "lucide-react";
 import { SignInGateModal } from "@/features/auth/SignInGateModal";
+import { celebrateFrom } from "@/features/season/confetti";
 import { CalcShareButton } from "@/features/tools/components/CalcShareButton";
 import { useIsEmbed } from "@/features/tools/embed/EmbedFrame";
 import { NextSteps } from "@/features/tools/components/NextSteps";
@@ -30,6 +31,7 @@ export function CalcSaveBar({
   const [status, setStatus] = useState<Status>("idle");
   const [updateProfile, setUpdateProfile] = useState(true);
   const [signInOpen, setSignInOpen] = useState(false);
+  const saveCardRef = useRef<HTMLDivElement>(null);
   const embedded = useIsEmbed();
   const signedIn = Boolean(calc.memberId);
 
@@ -70,6 +72,7 @@ export function CalcSaveBar({
     try {
       await calc.saveResult(payload, updateProfile);
       setStatus("saved");
+      celebrateFrom(saveCardRef.current);
     } catch {
       setStatus("error");
     }
@@ -79,7 +82,7 @@ export function CalcSaveBar({
     <>
       {notice}
       <NextSteps payload={payload} />
-      <div className="mt-5 rounded-xl border border-border bg-white p-4">
+      <div ref={saveCardRef} className="mt-5 rounded-xl border border-border bg-white p-4">
         {status === "saved" ? (
           <p className="flex flex-wrap items-center gap-2 text-sm text-foreground">
             <Check className="size-4 text-[#FF9800]" aria-hidden="true" />
