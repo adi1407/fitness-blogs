@@ -11,6 +11,7 @@ import { CookieConsentProvider } from "@/features/cookies/CookieConsentContext";
 import { CookieBanner } from "@/components/shared/CookieBanner";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { SeasonInit } from "@/features/season/SeasonInit";
+import { MidnightFireworks } from "@/features/season/components/MidnightFireworks";
 import { BRAND_NAME, BRAND_SLOGAN } from "@/lib/brand";
 import { ADSENSE_CLIENT } from "@/lib/ads/adsense";
 import { SOCIAL_SAME_AS } from "@/lib/social";
@@ -146,6 +147,7 @@ export default function RootLayout({
           <CookieConsentProvider>
             <ChromeGate>
               <SiteHeader />
+              <MidnightFireworks />
             </ChromeGate>
             <div className="flex min-h-full flex-1 flex-col pt-[var(--site-header-height)]">
               <Suspense fallback={null}>
