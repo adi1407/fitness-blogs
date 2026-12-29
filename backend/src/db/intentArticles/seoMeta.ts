@@ -244,6 +244,26 @@ export const SEO_META: Record<string, { metaTitle: string; metaDescription: stri
     metaDescription:
       "Calories in 1 teaspoon of ghee and 1 tablespoon, how free-pouring compares, ghee vs oil, and how to keep ghee in an Indian fat-loss or maintenance diet.",
   },
+  "calories-in-1-roti": {
+    metaTitle: "Calories in 1 Roti (Size, Ghee, Protein)",
+    metaDescription:
+      "How many calories in 1 roti? Small phulka, medium and large chapati, ghee on top, protein, and how to count rotis on a typical Indian plate.",
+  },
+  "calories-in-1-banana": {
+    metaTitle: "Calories in 1 Banana (Small to Large)",
+    metaDescription:
+      "Calories in 1 banana: small, medium and large peeled fruit, protein and carbs, ripeness, banana with milk, and how it fits a gym snack or fat-loss day.",
+  },
+  "calories-in-1-katori-rice": {
+    metaTitle: "Calories in 1 Katori of Rice",
+    metaDescription:
+      "Calories in 1 katori of rice: cooked bowl vs raw grams, small portion and full plate, white vs brown rice, ghee, and how to log rice without guessing.",
+  },
+  "calories-in-1-katori-dal": {
+    metaTitle: "Calories in 1 Katori Dal (Protein)",
+    metaDescription:
+      "Calories in 1 katori of dal: moong, toor, masoor and chana, protein per bowl, tadka oil, thick vs thin dal, and home dal vs rich restaurant dal.",
+  },
 };
 
 type SeoRewrite = {

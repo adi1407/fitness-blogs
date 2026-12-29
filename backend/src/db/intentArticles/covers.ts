@@ -40,6 +40,14 @@ export const INTENT_ARTICLE_COVERS: Record<string, string> = {
   // walking-weight-loss-hero.png was never added — the cover is set in the CMS instead.
   "what-is-progressive-overload":
     ".webp",
+  "calories-in-1-roti":
+    "https://images.unsplash.com/photo-1754394483922-4d3a10cc6187?auto=format&fit=crop&w=1600&h=900&q=80",
+  "calories-in-1-banana":
+    "https://images.unsplash.com/photo-1571771894821-ce9b6c11b08e?auto=format&fit=crop&w=1600&h=900&q=80",
+  "calories-in-1-katori-rice":
+    "https://images.unsplash.com/photo-1536304993881-ff6e9eefa2a6?auto=format&fit=crop&w=1600&h=900&q=80",
+  "calories-in-1-katori-dal":
+    "https://images.unsplash.com/photo-1626500154744-e4b394ffea16?auto=format&fit=crop&w=1600&h=900&q=80",
 };
 
 export function coverForSlug(slug: string): string {
